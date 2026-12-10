@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install KoperCAD on Windows without administrator rights | KoperCAD</title>
+<meta name="description" content="Install KoperCAD on Windows as a standard user: download the setup or portable zip, check the SHA256 sum, run it. Everything goes under your user profile.">
+<link rel="canonical" href="https://kopercad.com/install/">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KoperCAD">
+<meta property="og:title" content="Install KoperCAD on Windows without administrator rights | KoperCAD">
+<meta property="og:description" content="Install KoperCAD on Windows as a standard user: download the setup or portable zip, check the SHA256 sum, run it. Everything goes under your user profile.">
+<meta property="og:url" content="https://kopercad.com/install/">
+<meta property="og:image" content="https://kopercad.com/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does KoperCAD need administrator rights?", "acceptedAnswer": {"@type": "Answer", "text": "No. It installs per user and writes only under your user profile and the current user's registry."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+ <a class="brand" href="/"><img src="/assets/img/icon.svg" width="28" height="28" alt=""><span>Koper<b>CAD</b></span></a>
+ <nav class="main" aria-label="Main">
+  <a href="/#install">Install</a><a href="/#features">Features</a><a href="/#join">Test and contribute</a><a class="dl" href="/#install">Download</a>
+ </nav>
+</div></header>
+<main id="main">
+<section class="hero" style="border-top:0;padding-bottom:1rem"><div class="wrap" style="display:block;max-width:48rem">
+ <h1>Install KoperCAD without administrator rights</h1>
+ <p class="lede">KoperCAD installs for the current user only. A standard Windows account is enough.</p>
+</div></section>
+<section style="border-top:0;padding-top:2rem"><div class="wrap prose">
+<h2>Steps</h2><ol class="steps"><li><h3>Download</h3><p>Get <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a>.</p></li><li><h3>Check the file</h3><p>Compare its SHA-256 sum with <code>SHA256SUMS</code> on the same page.</p></li><li><h3>Run the installer</h3><p>The files are not code-signed yet, so Windows SmartScreen asks once: choose More info, then Run anyway.</p></li><li><h3>Open an example</h3><p>On the start screen choose Open example and pick the motor starter. Press Ctrl+K to search every command.</p></li></ol><h2>Where things go</h2><p>Only your user profile: <code>%LOCALAPPDATA%</code>, <code>%APPDATA%</code>, Documents and the current user's registry. Nothing is written to Program Files, the machine-wide registry or services, and no account or cloud service is needed.</p><h2>State of the release</h2><p>KoperCAD 0.1.0 is a pre-release. It has not yet been proven in daily professional use on Windows. If something fails, <a href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">report it</a> with your Windows version, graphics card and screen scaling.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <span>© 2026 KoperVonk</span>
+ <span><a href="/open-source-electrical-cad/">Open source electrical CAD</a> · <a href="/eplan-alternative/">EPLAN alternative</a> · <a href="/autocad-electrical-alternative/">AutoCAD Electrical alternative</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a></span>
+</div></footer>
+</body>
+</html>
