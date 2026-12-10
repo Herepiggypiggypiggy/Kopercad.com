@@ -45,66 +45,9 @@
   </div>
   <p class="dlnote">KoperCAD-0.1.0-setup.exe · pre-release</p>
  </div>
- <figure class="sheet live" id="live">
-  <button class="pause" type="button" aria-pressed="false" id="pause">Pause</button>
-  <svg viewBox="0 0 720 440" role="img" aria-labelledby="live-t live-d">
-   <title id="live-t">Live view of a motor starter</title>
-   <desc id="live-d">The start button is pressed, contactor K1 closes, current flows through the main circuit and the motor turns. Then the stop button is pressed and everything drops out.</desc>
-   <defs>
-    <path id="ma" d="M110 28V75M150 28V75M190 28V75"/>
-    <path id="mb" d="M110 105V150M150 105V150M190 105V150"/>
-    <path id="mc" d="M110 185V222M150 185V222M190 185V222"/>
-    <path id="md" d="M110 252V290L138 325M150 252V322M190 252V290L162 325"/>
-    <path id="ra" d="M430 50H620"/>
-    <path id="ca" d="M450 50V150"/>
-    <path id="sa" d="M450 140H510V160"/>
-    <path id="cb" d="M450 180V240"/>
-    <path id="sb" d="M510 190V210H450"/>
-    <path id="cn" d="M450 284V340H620"/>
-    <path id="lp" d="M590 50V256M590 284V340"/>
-   </defs>
-   <g>
-    <use href="#ma" class="base"/><use href="#mb" class="base"/><use href="#mc" class="base"/><use href="#md" class="base"/>
-    <use href="#ra" class="base"/><use href="#ca" class="base"/><use href="#sa" class="base"/><use href="#cb" class="base"/><use href="#sb" class="base"/><use href="#cn" class="base"/><use href="#lp" class="base"/>
-   </g>
-   <g>
-    <use href="#ma" class="wire src"/><use href="#mb" class="wire src"/><use href="#ra" class="wire src"/><use href="#ca" class="wire src"/><use href="#sa" class="wire src"/>
-    <use href="#mc" class="wire run"/><use href="#md" class="wire run"/><use href="#cb" class="wire run"/><use href="#sb" class="wire run"/><use href="#cn" class="wire run"/><use href="#lp" class="wire run"/>
-   </g>
-   <!-- main circuit -->
-   <g class="sym">
-    <rect x="105" y="75" width="10" height="30"/><rect x="145" y="75" width="10" height="30"/><rect x="185" y="75" width="10" height="30"/>
-    <rect x="95" y="222" width="110" height="30"/>
-    <circle cx="150" cy="350" r="28"/>
-    <g class="idle"><path d="M110 185L98 155M150 185L138 155M190 185L178 155"/></g>
-    <g class="run"><path d="M110 150V185M150 150V185M190 150V185"/></g>
-    <path d="M100 168H200" stroke-dasharray="3 3" stroke-width="1"/>
-   </g>
-   <g class="sym"><path d="M112 232V242H118V232H124V242M148 232V242H154V232H160V242M186 232V242H192V232H198V242" stroke-width="1"/></g>
-   <text x="150" y="347" text-anchor="middle" class="state" style="font-size:13px">M</text>
-   <text x="150" y="362" text-anchor="middle">3~</text>
-   <g class="rotor"><path d="M122 350H115M178 350H185" stroke="#c88a5e" stroke-width="3" fill="none"/></g>
-   <text x="60" y="96">-F1</text><text x="60" y="172">-K1</text><text x="60" y="242">-F2</text><text x="190" y="404">=A1+FLD-M1</text>
-   <g class="state"><text x="20" y="405" class="idle" style="fill:#a09e99">-K1 open</text><text x="20" y="405" class="run">-K1 closed</text>
-   <text x="20" y="421" class="idle" style="fill:#a09e99">-M1 stopped</text><text x="20" y="421" class="run">-M1 running</text></g>
-   <!-- control circuit -->
-   <g class="sym">
-    <path d="M450 80V110" /><path d="M444 82H456" stroke-width="1"/>
-    <circle cx="450" cy="150" r="2.5" fill="#e3e1dc"/><circle cx="450" cy="180" r="2.5" fill="#e3e1dc"/>
-    <path d="M450 180L438 152"/>
-    <circle cx="510" cy="160" r="2.5" fill="#e3e1dc"/><circle cx="510" cy="190" r="2.5" fill="#e3e1dc"/>
-    <g class="idle"><path d="M510 190L498 162"/></g><g class="run"><path d="M510 160V190"/></g>
-    <rect x="438" y="240" width="24" height="44"/>
-    <circle cx="590" cy="270" r="14"/><path d="M580 260L600 280M600 260L580 280" stroke-width="1"/>
-   </g>
-   <circle cx="590" cy="270" r="13" fill="#7fb086" class="run" style="opacity:0"/>
-   <g class="p0"><path d="M456 96H468" stroke="#e3e1dc" stroke-width="1.5"/><rect x="468" y="88" width="6" height="16" fill="#e3e1dc"/></g>
-   <g class="p1"><path d="M456 165H468" stroke="#e3e1dc" stroke-width="1.5"/><rect x="468" y="157" width="6" height="16" fill="#e3e1dc"/></g>
-   <text x="428" y="44" text-anchor="end">L1</text><text x="428" y="344" text-anchor="end">N</text>
-   <text x="408" y="100">-S0</text><text x="408" y="170">-S1</text>
-   <text x="524" y="180">-K1</text><text x="470" y="266">-K1</text><text x="608" y="274">-H1</text>
-  </svg>
-  <figcaption><span>Live view, redrawn for the web</span><span>start, run, stop</span></figcaption>
+ <figure class="sheet">
+  <img src="assets/img/hero.webp" width="1400" height="878" alt="KoperCAD showing the main circuit of a motor starter: three-phase fuses, contactor, overload relay, terminals and motor on an A3 sheet with a title block." fetchpriority="high">
+  <figcaption><span>Motor starter (example)</span><span>Page 1 of 2</span></figcaption>
  </figure>
 </div></section>
 
@@ -171,9 +114,5 @@
  <span>© 2026 KoperVonk</span>
  <span><a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a></span>
 </div></footer>
-<script>
-(function(){var f=document.getElementById('live'),b=document.getElementById('pause');
-b.addEventListener('click',function(){var p=f.classList.toggle('paused');b.setAttribute('aria-pressed',p);b.textContent=p?'Play':'Pause'});})();
-</script>
 </body>
 </html>
