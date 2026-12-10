@@ -80,3 +80,10 @@ footer a{color:var(--muted)}footer a:hover{color:var(--text)}
 .cols ul{margin:0 0 1.5rem;padding:0;list-style:none}
 .cols li{padding:.55rem 0;border-top:1px solid var(--line);color:var(--muted)}
 .cols li b{color:var(--text);font-weight:500}
+
+.prose{max-width:48rem}
+.prose h2{margin:2.5rem 0 .9rem}
+.prose h3{font-size:1.15rem;margin:1.4rem 0 .3rem}
+.prose p{color:var(--muted);text-wrap:pretty}
+.prose li{color:var(--muted)}.prose li b{color:var(--text);font-weight:500}
+.prose code{color:var(--text)}
