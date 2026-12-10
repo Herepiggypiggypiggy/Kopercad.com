@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KoperCAD: electrical CAD for control cabinets and machines</title>
+<meta name="description" content="KoperCAD is a free, local-first electrical CAD program for schematics, terminal and cable plans, cabinet layout in 3D, heat and airflow, and workshop output. Installs without administrator rights.">
+<link rel="canonical" href="https://kopercad.com/">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KoperCAD">
+<meta property="og:title" content="KoperCAD: electrical CAD for control cabinets and machines">
+<meta property="og:description" content="Schematic, cabinet layout, 3D, heat and workshop output in one local project. Free, open source, no administrator rights.">
+<meta property="og:url" content="https://kopercad.com/">
+<meta property="og:image" content="https://kopercad.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A motor starter schematic open in KoperCAD">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"KoperCAD","applicationCategory":"DesignApplication","operatingSystem":"Windows","description":"Local-first electrical CAD for control cabinets and machines: schematics, terminal and cable plans, cabinet layout in 3D, heat and airflow, simulation and workshop output.","url":"https://kopercad.com/","downloadUrl":"https://github.com/Herepiggypiggypiggy/kopercad/releases","license":"https://opensource.org/license/mit","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"KoperVonk","url":"https://kopercad.com/"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+ <a class="brand" href="/"><img src="assets/img/icon.svg" width="28" height="28" alt=""><span>Koper<b>CAD</b></span></a>
+ <nav class="main" aria-label="Main">
+  <a href="#install">Install</a><a href="#project">What it does</a><a href="#numbers">What is exact</a><a href="#open">Open source</a>
+  <a class="btn primary" href="#install">Download</a>
+ </nav>
+</div></header>
+<main id="main">
+<section class="hero" style="border-top:0"><div class="wrap">
+ <div>
+  <h1>Draw the schematic. The cabinet follows.</h1>
+  <p class="lede">KoperCAD carries one project from the first schematic to the workshop: tags, wire lists, terminal and cable plans, the layout on the mounting plate, 3D, heat, and the drilling template.</p>
+  <div class="cta">
+   <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Download for Windows</a>
+   <a class="btn" href="#install">How it installs</a>
+  </div>
+  <p class="fine">Installs for your own user account. No administrator rights, no account, no cloud service. Pre-release 0.1.0.</p>
+ </div>
+ <figure class="sheet">
+  <img src="assets/img/hero.webp" width="1400" height="878" alt="KoperCAD showing the main circuit of a motor starter: three-phase fuses, contactor, overload relay, terminals and motor on an A3 sheet with a title block." fetchpriority="high">
+  <figcaption><span>Motor starter (example)</span><span>Page 1 of 2</span></figcaption>
+ </figure>
+</div></section>
+
+<section id="install"><div class="wrap">
+ <h2>Install without an administrator</h2>
+ <p class="intro">Everything goes under your user profile. Nothing touches Program Files, the machine-wide registry or services, so a standard Windows account is enough.</p>
+ <ol class="steps">
+  <li><h3>Download</h3><p>Get <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the Releases page.</p></li>
+  <li><h3>Run the installer</h3><p>It installs per user. The files are not code-signed yet, so Windows SmartScreen asks once: choose More info, then Run anyway.</p></li>
+  <li><h3>Open an example</h3><p>On the start screen, choose Open example and pick the motor starter. Press Ctrl+K to search every command.</p></li>
+ </ol>
+ <p class="hash">Check the download against <code>SHA256SUMS</code> on the same page. <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases on GitHub</a></p>
+</div></section>
+
+<section id="project"><div class="wrap">
+ <h2>One project, from first sketch to handover</h2>
+ <p class="intro">The schematic is the single source of truth. Tags, cross references, wire lists and the cabinet all read from it, so they cannot drift apart.</p>
+ <div class="row">
+  <div><h3>Draw with the keyboard</h3><p>IEC 60617 symbols, IEC 81346 tags (<code>=plant +location -device</code>), automatic wire numbers and potentials, cross references and terminal strips.</p><p>Press Q to place, W to wire, R to rotate, Ctrl+D to duplicate and continue a pattern.</p></div>
+  <figure class="sheet"><img loading="lazy" src="assets/img/command-search.webp" width="1600" height="900" alt="The command search in KoperCAD listing commands for the open schematic."><figcaption><span>Ctrl+K</span><span>command search</span></figcaption></figure>
+ </div>
+ <div class="row flip">
+  <div><h3>Lay out the cabinet</h3><p>Place devices on the mounting plate with rails and ducts, check for clashes, size the enclosure, and route wires through the ducts to get cut lengths.</p></div>
+  <figure class="sheet"><img loading="lazy" src="assets/img/cabinet.webp" width="1600" height="900" alt="The cabinet workspace: a mounting plate with DIN rails, ducts and placed devices."><figcaption><span>Cabinet</span><span>plate view</span></figcaption></figure>
+ </div>
+ <div class="row">
+  <div><h3>See it in 3D, and see the heat</h3><p>Orbit the cabinet, measure, cut a section, open the door. Switch on the heat view to find hot spots before anything is built.</p></div>
+  <figure class="sheet"><img loading="lazy" src="assets/img/view-3d.webp" width="1600" height="900" alt="A 3D view of a cabinet with devices on rails and wire ducts, labelled F1, F2, K1, S0 and S1."><figcaption><span>3D view</span><span>layers, section, measure</span></figcaption></figure>
+ </div>
+ <ul class="plain" style="margin-top:3.5rem">
+  <li><b>Simulate</b> contactors, timers, lamps and motors, and try fault scenarios.</li>
+  <li><b>Check</b> the design against selected IEC 60204-1, NFPA 79 and UL 508A rules, with wire sizing and protection.</li>
+  <li><b>Hand over</b> a drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and drilling template.</li>
+  <li><b>Learn</b> inside the program with lessons that check your work.</li>
+ </ul>
+</div></section>
+
+<section id="numbers"><div class="wrap">
+ <h2>What is exact, and what is an estimate</h2>
+ <p class="intro">KoperCAD marks estimates in the program with “(estimate)”. Here is the same split.</p>
+ <table>
+  <tr><th scope="row">Tags, cross references, wire and terminal lists, parts list</th><td class="ex">Exact, derived from the model.</td></tr>
+  <tr><th scope="row">Wire lengths after routing</th><td>Geometric, from the layout and the duct model.</td></tr>
+  <tr><th scope="row">Wire sizing, ampacity, voltage drop</th><td>Planning values. The tables are not yet verified against the standards.</td></tr>
+  <tr><th scope="row">Heat and airflow</th><td>A physical model with a stated accuracy. The 3D airflow result is marked “not validated”.</td></tr>
+  <tr><th scope="row">Standards checks, functional safety</th><td>A subset of the rules and a calculation aid. Not a certification.</td></tr>
+ </table>
+</div></section>
+
+<section id="open"><div class="wrap two">
+ <div>
+  <h2>Open source, and local</h2>
+  <p>Licensed MIT or Apache-2.0. Copyright KoperVonk. One SQLite project file, no account, works offline. Written in Rust, with Python as a scripting layer.</p>
+  <p><a href="https://github.com/Herepiggypiggypiggy/kopercad">Source on GitHub</a></p>
+ </div>
+ <div>
+  <h2>Early software</h2>
+  <p>KoperCAD is a pre-release. It is not yet proven in daily professional use on Windows, and the binaries are unsigned. The README lists the weaknesses plainly.</p>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <span>© 2026 KoperVonk. KoperCAD is MIT or Apache-2.0 licensed.</span>
+ <span><a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a></span>
+</div></footer>
+</body>
+</html>
