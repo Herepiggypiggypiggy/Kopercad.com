@@ -76,7 +76,7 @@
  </div>
  <div class="row">
   <div><h3>See it in 3D, and see the heat</h3><p>Orbit the cabinet, measure, cut a section, open the door. Switch on the heat view to find hot spots before anything is built.</p></div>
-  <figure class="sheet"><img loading="lazy" src="assets/img/view-3d.webp" width="1600" height="900" alt="A 3D view of a cabinet with devices on rails and wire ducts, labelled F1, F2, K1, S0 and S1."><figcaption><span>3D view</span><span>layers, section, measure</span></figcaption></figure>
+  <figure class="sheet"><video id="heatclip" muted loop playsinline preload="metadata" poster="assets/media/heat-airflow-poster.webp" width="1504" height="1216" aria-label="Recorded from KoperCAD: air streamlines from a filter fan at the bottom of a cabinet to a grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video><figcaption><span>Heat and airflow</span><span>recorded from the program</span><button type="button" id="heatpause" class="pause">Pause</button></figcaption></figure>
  </div>
  <ul class="plain" style="margin-top:3.5rem">
   <li><b>Check</b> the design against selected IEC 60204-1, NFPA 79 and UL 508A rules, with wire sizing and protection.</li>
@@ -116,5 +116,13 @@
  <span>© 2026 KoperVonk</span>
  <span><a href="/open-source-electrical-cad/">Open source electrical CAD</a> · <a href="/eplan-alternative/">EPLAN alternative</a> · <a href="/autocad-electrical-alternative/">AutoCAD Electrical alternative</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a></span>
 </div></footer>
+<script>
+(function(){var v=document.getElementById('heatclip'),b=document.getElementById('heatpause');if(!v||!b)return;
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function sync(){b.textContent=v.paused?'Play':'Pause'}
+if(!reduce){v.play().catch(function(){});}
+b.addEventListener('click',function(){v.paused?v.play():v.pause()});
+v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();})();
+</script>
 </body>
 </html>

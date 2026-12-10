@@ -89,3 +89,6 @@ footer a{color:var(--muted)}footer a:hover{color:var(--text)}
 .prose code{color:var(--text)}
 .contact{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--muted);max-width:46rem}
 
+.sheet video{display:block;width:100%;height:auto;background:var(--bg0)}
+.pause{margin-left:auto;background:none;border:1px solid var(--line2);color:var(--muted);font:inherit;font-size:.8rem;padding:.15rem .6rem;cursor:pointer;border-radius:0}
+.pause:hover{color:var(--text);border-color:var(--copper)}
