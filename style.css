@@ -17,13 +17,14 @@ header.top .wrap{display:flex;align-items:center;gap:2rem;height:3.5rem}
 .brand{display:flex;align-items:center;gap:.65rem;color:var(--text);text-decoration:none;font:600 1.2rem/1 "Plex Cond",sans-serif;letter-spacing:.01em}
 .brand img{width:28px;height:28px;border-radius:6px}
 .brand b{color:var(--copper);font-weight:600}
-nav.main{display:flex;gap:1.6rem;margin-left:auto}
-nav.main a{color:var(--muted);text-decoration:none;font-size:.95rem}
+nav.main{display:flex;align-items:stretch;gap:1.75rem;margin-left:auto;height:100%}
+nav.main a{display:flex;align-items:center;color:var(--muted);text-decoration:none;font-size:.95rem;border-bottom:2px solid transparent;border-top:2px solid transparent}
 nav.main a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.25rem;border-radius:4px;font-weight:500;text-decoration:none;border:1px solid var(--line2);color:var(--text);background:var(--bg2);touch-action:manipulation}
-.btn:hover{background:var(--bg3);color:var(--text)}
-.btn.primary{background:var(--copper);border-color:var(--copper);color:var(--on-copper)}
-.btn.primary:hover{background:var(--copper-hi);border-color:var(--copper-hi);color:var(--on-copper)}
+nav.main a.dl{color:var(--copper-hi);border-bottom-color:var(--copper)}
+.btn{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.25rem;border-radius:0;font-weight:500;text-decoration:none;border:1px solid var(--line2);color:var(--text);background:transparent;touch-action:manipulation;transition:background-color .15s,color .15s,border-color .15s}
+.btn:hover{border-color:var(--text);color:var(--text)}
+.btn.primary{border-color:var(--copper);color:var(--copper-hi)}
+.btn.primary:hover{background:var(--copper);color:var(--on-copper)}
 .hero{padding:4.5rem 0 3rem}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3.5rem;align-items:center}
 h1,h2,h3{font-family:"Plex Cond",sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
@@ -63,11 +64,51 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3.5rem;color:var(--mute
 footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;justify-content:space-between}
 footer a{color:var(--muted)}footer a:hover{color:var(--text)}
 @media (max-width:56rem){
- .hero .wrap,.row,.row.flip,.two{grid-template-columns:1fr;gap:2rem}
+ .hero .wrap,.row,.row.flip,.two,.cols{grid-template-columns:1fr;gap:2rem}
  .row.flip .sheet{order:0}
  .steps{grid-template-columns:1fr}.steps li{border-left:0;border-top:1px solid var(--line2)}.steps li:first-child{border-top:0}
- nav.main a:not(.btn){display:none}
+ nav.main a:not(.dl){display:none}
  .hero{padding-top:2.5rem}
  th{width:40%}
 }
 @media (prefers-reduced-motion:no-preference){.hero .sheet{animation:in .6s ease-out both}@keyframes in{from{opacity:0}to{opacity:1}}}
+
+.dlnote{font:400 .85rem/1.4 "Plex Mono",monospace;color:var(--muted);margin:.8rem 0 0}
+.textlink{color:var(--text);padding:0 .25rem;min-height:2.75rem;display:inline-flex;align-items:center}
+.live{background:var(--bg1)}
+.live svg{display:block;width:100%;height:auto}
+.live .pause{position:absolute;right:.9rem;top:.9rem;background:var(--bg2);border:1px solid var(--line2);color:var(--muted);font:400 .8rem "Plex Mono",monospace;padding:.3rem .6rem;cursor:pointer;border-radius:0;min-height:2rem}
+.live .pause:hover{color:var(--text);border-color:var(--text)}
+/* schematic drawing */
+.live text{font-family:"Plex Mono",monospace;font-size:11px;fill:#a09e99}
+.live .sym{fill:none;stroke:#e3e1dc;stroke-width:1.5}
+.live .base{fill:none;stroke:#3b3b41;stroke-width:1.5}
+.live .wire{fill:none;stroke:#8fa8c8;stroke-width:2;stroke-dasharray:5 7;opacity:0}
+.live .wire.src{opacity:1}
+.live .on{opacity:0}
+.live .state{fill:#e3e1dc}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.live .wire{animation:flow .9s linear infinite}
+@keyframes run{0%,21%{opacity:0}22%,81%{opacity:1}82%,100%{opacity:0}}
+@keyframes off{0%,21%{opacity:1}22%,81%{opacity:0}82%,100%{opacity:1}}
+@keyframes push1{0%,19%{transform:translateY(0)}21%,25%{transform:translateX(-6px)}27%,100%{transform:translateY(0)}}
+@keyframes push0{0%,79%{transform:translateY(0)}81%,85%{transform:translateX(-6px)}87%,100%{transform:translateY(0)}}
+@keyframes gap0{0%,79%{opacity:0}81%,85%{opacity:1}86%,100%{opacity:0}}
+@keyframes spin{0%,22%{transform:rotate(0)}30%{transform:rotate(360deg)}80%{transform:rotate(3600deg)}90%,100%{transform:rotate(3960deg)}}
+.live .run{animation:run 12s linear infinite both}
+.live .wire.run{animation:run 12s linear infinite both,flow .9s linear infinite}
+.live .idle{animation:off 12s linear infinite both}
+.live .p1{animation:push1 12s ease-in-out infinite}
+.live .p0{animation:push0 12s ease-in-out infinite}
+.live .gap0{animation:gap0 12s linear infinite both}
+.live .rotor{transform-box:view-box;transform-origin:150px 350px;animation:spin 12s linear infinite}
+.live.paused *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){
+ .live *{animation:none!important}
+ .live .wire.run,.live .run{opacity:1}.live .idle,.live .gap0{opacity:0}.live .pause{display:none}
+}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3.5rem}
+.cols h3{margin-bottom:.8rem}
+.cols ul{margin:0 0 1.5rem;padding:0;list-style:none}
+.cols li{padding:.55rem 0;border-top:1px solid var(--line);color:var(--muted)}
+.cols li b{color:var(--text);font-weight:500}

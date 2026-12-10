@@ -31,39 +31,95 @@
 <header class="top"><div class="wrap">
  <a class="brand" href="/"><img src="assets/img/icon.svg" width="28" height="28" alt=""><span>Koper<b>CAD</b></span></a>
  <nav class="main" aria-label="Main">
-  <a href="#install">Install</a><a href="#project">What it does</a><a href="#numbers">What is exact</a><a href="#open">Open source</a>
-  <a class="btn primary" href="#install">Download</a>
+  <a href="#install">Install</a><a href="#features">Features</a><a href="#join">Test and contribute</a><a class="dl" href="#install">Download</a>
  </nav>
 </div></header>
 <main id="main">
 <section class="hero" style="border-top:0"><div class="wrap">
  <div>
   <h1>Draw the schematic. The cabinet follows.</h1>
-  <p class="lede">KoperCAD carries one project from the first schematic to the workshop: tags, wire lists, terminal and cable plans, the layout on the mounting plate, 3D, heat, and the drilling template.</p>
+  <p class="lede">Electrical CAD for control cabinets and machines, from the first schematic to the drilling template.</p>
   <div class="cta">
    <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Download for Windows</a>
-   <a class="btn" href="#install">How it installs</a>
+   <a class="textlink" href="https://github.com/Herepiggypiggypiggy/kopercad">Source on GitHub</a>
   </div>
-  <p class="fine">Installs for your own user account. No administrator rights, no account, no cloud service. Pre-release 0.1.0.</p>
+  <p class="dlnote">KoperCAD-0.1.0-setup.exe · pre-release</p>
  </div>
- <figure class="sheet">
-  <img src="assets/img/hero.webp" width="1400" height="878" alt="KoperCAD showing the main circuit of a motor starter: three-phase fuses, contactor, overload relay, terminals and motor on an A3 sheet with a title block." fetchpriority="high">
-  <figcaption><span>Motor starter (example)</span><span>Page 1 of 2</span></figcaption>
+ <figure class="sheet live" id="live">
+  <button class="pause" type="button" aria-pressed="false" id="pause">Pause</button>
+  <svg viewBox="0 0 720 440" role="img" aria-labelledby="live-t live-d">
+   <title id="live-t">Live view of a motor starter</title>
+   <desc id="live-d">The start button is pressed, contactor K1 closes, current flows through the main circuit and the motor turns. Then the stop button is pressed and everything drops out.</desc>
+   <defs>
+    <path id="ma" d="M110 28V75M150 28V75M190 28V75"/>
+    <path id="mb" d="M110 105V150M150 105V150M190 105V150"/>
+    <path id="mc" d="M110 185V222M150 185V222M190 185V222"/>
+    <path id="md" d="M110 252V290L138 325M150 252V322M190 252V290L162 325"/>
+    <path id="ra" d="M430 50H620"/>
+    <path id="ca" d="M450 50V150"/>
+    <path id="sa" d="M450 140H510V160"/>
+    <path id="cb" d="M450 180V240"/>
+    <path id="sb" d="M510 190V210H450"/>
+    <path id="cn" d="M450 284V340H620"/>
+    <path id="lp" d="M590 50V256M590 284V340"/>
+   </defs>
+   <g>
+    <use href="#ma" class="base"/><use href="#mb" class="base"/><use href="#mc" class="base"/><use href="#md" class="base"/>
+    <use href="#ra" class="base"/><use href="#ca" class="base"/><use href="#sa" class="base"/><use href="#cb" class="base"/><use href="#sb" class="base"/><use href="#cn" class="base"/><use href="#lp" class="base"/>
+   </g>
+   <g>
+    <use href="#ma" class="wire src"/><use href="#mb" class="wire src"/><use href="#ra" class="wire src"/><use href="#ca" class="wire src"/><use href="#sa" class="wire src"/>
+    <use href="#mc" class="wire run"/><use href="#md" class="wire run"/><use href="#cb" class="wire run"/><use href="#sb" class="wire run"/><use href="#cn" class="wire run"/><use href="#lp" class="wire run"/>
+   </g>
+   <!-- main circuit -->
+   <g class="sym">
+    <rect x="105" y="75" width="10" height="30"/><rect x="145" y="75" width="10" height="30"/><rect x="185" y="75" width="10" height="30"/>
+    <rect x="95" y="222" width="110" height="30"/>
+    <circle cx="150" cy="350" r="28"/>
+    <g class="idle"><path d="M110 185L98 155M150 185L138 155M190 185L178 155"/></g>
+    <g class="run"><path d="M110 150V185M150 150V185M190 150V185"/></g>
+    <path d="M100 168H200" stroke-dasharray="3 3" stroke-width="1"/>
+   </g>
+   <g class="sym"><path d="M112 232V242H118V232H124V242M148 232V242H154V232H160V242M186 232V242H192V232H198V242" stroke-width="1"/></g>
+   <text x="150" y="347" text-anchor="middle" class="state" style="font-size:13px">M</text>
+   <text x="150" y="362" text-anchor="middle">3~</text>
+   <g class="rotor"><path d="M122 350H115M178 350H185" stroke="#c88a5e" stroke-width="3" fill="none"/></g>
+   <text x="60" y="96">-F1</text><text x="60" y="172">-K1</text><text x="60" y="242">-F2</text><text x="190" y="404">=A1+FLD-M1</text>
+   <g class="state"><text x="20" y="405" class="idle" style="fill:#a09e99">-K1 open</text><text x="20" y="405" class="run">-K1 closed</text>
+   <text x="20" y="421" class="idle" style="fill:#a09e99">-M1 stopped</text><text x="20" y="421" class="run">-M1 running</text></g>
+   <!-- control circuit -->
+   <g class="sym">
+    <path d="M450 80V110" /><path d="M444 82H456" stroke-width="1"/>
+    <circle cx="450" cy="150" r="2.5" fill="#e3e1dc"/><circle cx="450" cy="180" r="2.5" fill="#e3e1dc"/>
+    <path d="M450 180L438 152"/>
+    <circle cx="510" cy="160" r="2.5" fill="#e3e1dc"/><circle cx="510" cy="190" r="2.5" fill="#e3e1dc"/>
+    <g class="idle"><path d="M510 190L498 162"/></g><g class="run"><path d="M510 160V190"/></g>
+    <rect x="438" y="240" width="24" height="44"/>
+    <circle cx="590" cy="270" r="14"/><path d="M580 260L600 280M600 260L580 280" stroke-width="1"/>
+   </g>
+   <circle cx="590" cy="270" r="13" fill="#7fb086" class="run" style="opacity:0"/>
+   <g class="p0"><path d="M456 96H468" stroke="#e3e1dc" stroke-width="1.5"/><rect x="468" y="88" width="6" height="16" fill="#e3e1dc"/></g>
+   <g class="p1"><path d="M456 165H468" stroke="#e3e1dc" stroke-width="1.5"/><rect x="468" y="157" width="6" height="16" fill="#e3e1dc"/></g>
+   <text x="428" y="44" text-anchor="end">L1</text><text x="428" y="344" text-anchor="end">N</text>
+   <text x="408" y="100">-S0</text><text x="408" y="170">-S1</text>
+   <text x="524" y="180">-K1</text><text x="470" y="266">-K1</text><text x="608" y="274">-H1</text>
+  </svg>
+  <figcaption><span>Live view, redrawn for the web</span><span>start, run, stop</span></figcaption>
  </figure>
 </div></section>
 
 <section id="install"><div class="wrap">
  <h2>Install without an administrator</h2>
- <p class="intro">Everything goes under your user profile. Nothing touches Program Files, the machine-wide registry or services, so a standard Windows account is enough.</p>
+ <p class="intro">Everything goes under your user profile. Nothing touches Program Files, the machine-wide registry or services, so a standard Windows account is enough. No account to create, no cloud service.</p>
  <ol class="steps">
-  <li><h3>Download</h3><p>Get <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the Releases page.</p></li>
-  <li><h3>Run the installer</h3><p>It installs per user. The files are not code-signed yet, so Windows SmartScreen asks once: choose More info, then Run anyway.</p></li>
+  <li><h3>Download</h3><p>Get <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the Releases page. Check it against <code>SHA256SUMS</code> there.</p></li>
+  <li><h3>Run the installer</h3><p>The files are not code-signed yet, so Windows SmartScreen asks once: choose More info, then Run anyway.</p></li>
   <li><h3>Open an example</h3><p>On the start screen, choose Open example and pick the motor starter. Press Ctrl+K to search every command.</p></li>
  </ol>
- <p class="hash">Check the download against <code>SHA256SUMS</code> on the same page. <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases on GitHub</a></p>
+ <p class="hash"><a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases on GitHub</a></p>
 </div></section>
 
-<section id="project"><div class="wrap">
+<section id="features"><div class="wrap">
  <h2>One project, from first sketch to handover</h2>
  <p class="intro">The schematic is the single source of truth. Tags, cross references, wire lists and the cabinet all read from it, so they cannot drift apart.</p>
  <div class="row">
@@ -79,40 +135,45 @@
   <figure class="sheet"><img loading="lazy" src="assets/img/view-3d.webp" width="1600" height="900" alt="A 3D view of a cabinet with devices on rails and wire ducts, labelled F1, F2, K1, S0 and S1."><figcaption><span>3D view</span><span>layers, section, measure</span></figcaption></figure>
  </div>
  <ul class="plain" style="margin-top:3.5rem">
-  <li><b>Simulate</b> contactors, timers, lamps and motors, and try fault scenarios.</li>
   <li><b>Check</b> the design against selected IEC 60204-1, NFPA 79 and UL 508A rules, with wire sizing and protection.</li>
   <li><b>Hand over</b> a drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and drilling template.</li>
   <li><b>Learn</b> inside the program with lessons that check your work.</li>
  </ul>
 </div></section>
 
-<section id="numbers"><div class="wrap">
- <h2>What is exact, and what is an estimate</h2>
- <p class="intro">KoperCAD marks estimates in the program with “(estimate)”. Here is the same split.</p>
- <table>
-  <tr><th scope="row">Tags, cross references, wire and terminal lists, parts list</th><td class="ex">Exact, derived from the model.</td></tr>
-  <tr><th scope="row">Wire lengths after routing</th><td>Geometric, from the layout and the duct model.</td></tr>
-  <tr><th scope="row">Wire sizing, ampacity, voltage drop</th><td>Planning values. The tables are not yet verified against the standards.</td></tr>
-  <tr><th scope="row">Heat and airflow</th><td>A physical model with a stated accuracy. The 3D airflow result is marked “not validated”.</td></tr>
-  <tr><th scope="row">Standards checks, functional safety</th><td>A subset of the rules and a calculation aid. Not a certification.</td></tr>
- </table>
-</div></section>
-
-<section id="open"><div class="wrap two">
- <div>
-  <h2>Open source, and local</h2>
-  <p>Licensed MIT or Apache-2.0. Copyright KoperVonk. One SQLite project file, no account, works offline. Written in Rust, with Python as a scripting layer.</p>
-  <p><a href="https://github.com/Herepiggypiggypiggy/kopercad">Source on GitHub</a></p>
- </div>
- <div>
-  <h2>Early software</h2>
-  <p>KoperCAD is a pre-release. It is not yet proven in daily professional use on Windows, and the binaries are unsigned. The README lists the weaknesses plainly.</p>
+<section id="join"><div class="wrap">
+ <h2>Early test users and contributors</h2>
+ <p class="intro">KoperCAD is a pre-release and has not yet been proven in daily professional use on Windows. Real projects on real machines find what automated tests cannot.</p>
+ <div class="cols">
+  <div>
+   <h3>Test it</h3>
+   <ul>
+    <li><b>Open the examples</b> and work through a lesson.</li>
+    <li><b>Draw a small real job</b> and note where it stops you.</li>
+    <li><b>Tell us your setup</b> when something fails: Windows version, graphics card, screen scaling.</li>
+   </ul>
+   <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">Report a problem</a>
+  </div>
+  <div>
+   <h3>Contribute</h3>
+   <ul>
+    <li><b>Code</b> is Rust. Build with <code>cargo build</code>; format, lint and test before you open a pull request.</li>
+    <li><b>One area per pull request</b>, so it can be reviewed quickly.</li>
+    <li><b>Add-ons</b> are <code>.kcaddon</code> packages that extend the program without touching its core.</li>
+    <li><b>Licence:</b> MIT or Apache-2.0, as you prefer. Copyright KoperVonk.</li>
+   </ul>
+   <a class="btn" href="https://github.com/Herepiggypiggypiggy/kopercad">Read the source</a>
+  </div>
  </div>
 </div></section>
 </main>
 <footer><div class="wrap">
- <span>© 2026 KoperVonk. KoperCAD is MIT or Apache-2.0 licensed.</span>
+ <span>© 2026 KoperVonk</span>
  <span><a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a></span>
 </div></footer>
+<script>
+(function(){var f=document.getElementById('live'),b=document.getElementById('pause');
+b.addEventListener('click',function(){var p=f.classList.toggle('paused');b.setAttribute('aria-pressed',p);b.textContent=p?'Play':'Pause'});})();
+</script>
 </body>
 </html>
