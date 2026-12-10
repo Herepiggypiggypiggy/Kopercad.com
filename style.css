@@ -87,3 +87,5 @@ footer a{color:var(--muted)}footer a:hover{color:var(--text)}
 .prose p{color:var(--muted);text-wrap:pretty}
 .prose li{color:var(--muted)}.prose li b{color:var(--text);font-weight:500}
 .prose code{color:var(--text)}
+.contact{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--muted);max-width:46rem}
+
