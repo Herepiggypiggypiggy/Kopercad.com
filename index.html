@@ -39,7 +39,7 @@
 <section class="hero" style="border-top:0"><div class="wrap">
  <div>
   <h1>Open source electrical CAD</h1>
-  <p class="lede">For control cabinets and machines, from the first schematic to the drilling template.</p>
+  <p class="lede">Schematics, cabinet layout, 3D, heat simulation and airflow (CFD), live machine simulation and workshop output in one local project. Runs on Windows without administrator rights.</p>
   <div class="cta">
    <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Download for Windows</a>
    <a class="textlink" href="https://github.com/Herepiggypiggypiggy/kopercad">Source on GitHub</a>
@@ -47,8 +47,8 @@
   <p class="dlnote">KoperCAD-0.1.0-setup.exe · pre-release</p>
  </div>
  <figure class="sheet">
-  <img src="assets/img/hero.webp" width="1400" height="878" alt="KoperCAD showing the main circuit of a motor starter: three-phase fuses, contactor, overload relay, terminals and motor on an A3 sheet with a title block." fetchpriority="high">
-  <figcaption><span>Motor starter (example)</span><span>Page 1 of 2</span></figcaption>
+  <video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/crane-live-poster.webp" width="1600" height="740" aria-label="Recorded from KoperCAD: the crane example in Live view. The hoist is driven from the controller and the hook rises in the 3D window beside the schematic."><source src="assets/media/crane-live.mp4" type="video/mp4"></video>
+  <figcaption><span>Crane example, live view</span><span>recorded from the program</span><button type="button" id="heropause" class="pause">Pause</button></figcaption>
  </figure>
 </div></section>
 
@@ -75,10 +75,11 @@
   <figure class="sheet"><img loading="lazy" src="assets/img/cabinet.webp" width="1600" height="900" alt="The cabinet workspace: a mounting plate with DIN rails, ducts and placed devices."><figcaption><span>Cabinet</span><span>plate view</span></figcaption></figure>
  </div>
  <div class="row">
-  <div><h3>See it in 3D, and see the heat</h3><p>Orbit the cabinet, measure, cut a section, open the door. Switch on the heat view to find hot spots before anything is built.</p></div>
+  <div><h3>See it in 3D, and see the heat and airflow</h3><p>Orbit the cabinet, measure, cut a section, open the door. A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Results are models, labelled as estimates.</p></div>
   <figure class="sheet"><video id="heatclip" muted loop playsinline preload="metadata" poster="assets/media/heat-airflow-poster.webp" width="1504" height="1216" aria-label="Recorded from KoperCAD: air streamlines from a filter fan at the bottom of a cabinet to a grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video><figcaption><span>Heat and airflow</span><span>recorded from the program</span><button type="button" id="heatpause" class="pause">Pause</button></figcaption></figure>
  </div>
  <ul class="plain" style="margin-top:3.5rem">
+  <li><b>Simulate live</b>: contactors, timers, lamps and motors behave, and you can try fault scenarios. The crane example couples drives and motors to a 3D hoist.</li>
   <li><b>Check</b> the design against selected IEC 60204-1, NFPA 79 and UL 508A rules, with wire sizing and protection.</li>
   <li><b>Hand over</b> a drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and drilling template.</li>
   <li><b>Learn</b> inside the program with lessons that check your work.</li>
@@ -117,12 +118,12 @@
  <span><a href="/open-source-electrical-cad/">Open source electrical CAD</a> · <a href="/eplan-alternative/">EPLAN alternative</a> · <a href="/autocad-electrical-alternative/">AutoCAD Electrical alternative</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a></span>
 </div></footer>
 <script>
-(function(){var v=document.getElementById('heatclip'),b=document.getElementById('heatpause');if(!v||!b)return;
-var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+[['heroclip','heropause'],['heatclip','heatpause']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
 function sync(){b.textContent=v.paused?'Play':'Pause'}
-if(!reduce){v.play().catch(function(){});}
-b.addEventListener('click',function(){v.paused?v.play():v.pause()});
-v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();})();
+b.addEventListener('click',function(){v.paused?v.play():v.pause()});v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();
+if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){if(!v.dataset.manual)v.play().catch(function(){})}else v.pause()})},{threshold:.3}).observe(v)}
+else if(!reduce){v.play().catch(function(){})}});})();
 </script>
 </body>
 </html>
