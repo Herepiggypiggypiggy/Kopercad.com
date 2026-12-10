@@ -68,7 +68,7 @@
  <p class="intro">The schematic is the single source of truth. Tags, cross references, wire lists and the cabinet all read from it, so they cannot drift apart.</p>
  <div class="row">
   <div><h3>Draw with the keyboard</h3><p>IEC 60617 symbols, IEC 81346 tags (<code>=plant +location -device</code>), automatic wire numbers and potentials, cross references and terminal strips.</p><p>Press Q to place, W to wire, R to rotate, Ctrl+D to duplicate and continue a pattern.</p></div>
-  <figure class="sheet"><img loading="lazy" src="assets/img/command-search.webp" width="1600" height="900" alt="The command search in KoperCAD listing commands for the open schematic."><figcaption><span>Ctrl+K</span><span>command search</span></figcaption></figure>
+  <figure class="sheet"><video id="drawclip" muted playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video><figcaption><span>Place by keyboard</span><span>recorded from the program</span><button type="button" id="drawreplay" class="pause">Replay</button></figcaption></figure>
  </div>
  <div class="row flip">
   <div><h3>Lay out the cabinet</h3><p>Place devices on the mounting plate with rails and ducts, check for clashes, size the enclosure, and route wires through the ducts to get cut lengths.</p></div>
@@ -126,11 +126,10 @@ if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(
 else if(!reduce){v.play().catch(function(){})}});})();
 </script>
 <script>
-(function(){var v=document.getElementById('cabclip'),b=document.getElementById('cabreplay');if(!v||!b)return;
-var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+[['cabclip','cabreplay'],['drawclip','drawreplay']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
 b.addEventListener('click',function(){v.currentTime=0;v.play().catch(function(){})});
-if(!reduce&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){v.play().catch(function(){});o.disconnect()}},{threshold:.5});o.observe(v)}
-})();
+if(!reduce&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){v.play().catch(function(){});o.disconnect()}},{threshold:.5});o.observe(v)}});})();
 </script>
 </body>
 </html>
