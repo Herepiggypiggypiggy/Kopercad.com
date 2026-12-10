@@ -47,8 +47,8 @@
   <p class="dlnote">KoperCAD-0.1.0-setup.exe · pre-release</p>
  </div>
  <figure class="sheet">
-  <img src="assets/img/hero.webp" width="1400" height="878" alt="KoperCAD showing the main circuit of a motor starter: three-phase fuses, contactor, overload relay, terminals and motor on an A3 sheet with a title block." fetchpriority="high">
-  <figcaption><span>Motor starter (example)</span><span>Page 1 of 2</span></figcaption>
+  <video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/crane-live-poster.webp" width="1600" height="740" aria-label="Recorded from KoperCAD: the crane example in Live view. The hoist is driven from the controller and the hook rises in the 3D window while the schematic stays beside it."><source src="assets/media/crane-live.mp4" type="video/mp4"></video>
+  <figcaption><span>Crane example, live view</span><span>recorded from the program</span><button type="button" id="heropause" class="pause">Pause</button></figcaption>
  </figure>
 </div></section>
 
@@ -118,6 +118,14 @@
 </div></footer>
 <script>
 (function(){var v=document.getElementById('heatclip'),b=document.getElementById('heatpause');if(!v||!b)return;
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function sync(){b.textContent=v.paused?'Play':'Pause'}
+if(!reduce){v.play().catch(function(){});}
+b.addEventListener('click',function(){v.paused?v.play():v.pause()});
+v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();})();
+</script>
+<script>
+(function(){var v=document.getElementById('heroclip'),b=document.getElementById('heropause');if(!v||!b)return;
 var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function sync(){b.textContent=v.paused?'Play':'Pause'}
 if(!reduce){v.play().catch(function(){});}
