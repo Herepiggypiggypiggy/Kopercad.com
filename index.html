@@ -47,8 +47,8 @@
   <p class="dlnote">KoperCAD-0.1.0-setup.exe · pre-release</p>
  </div>
  <figure class="sheet">
-  <video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/crane-live-poster.webp" width="1600" height="740" aria-label="Recorded from KoperCAD: the crane example in Live view. The hoist is driven from the controller and the hook rises in the 3D window beside the schematic."><source src="assets/media/crane-live.mp4" type="video/mp4"></video>
-  <figcaption><span>Crane example, live view</span><span>recorded from the program</span><button type="button" id="heropause" class="pause">Pause</button></figcaption>
+  <video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/heat-airflow-poster.webp" width="1280" height="1216" aria-label="Recorded from KoperCAD: a heat and airflow simulation of a populated control cabinet. Streamlines run from the filter fan at the bottom to the grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video>
+  <figcaption><span>Heat and airflow simulation (model)</span><span>recorded from the program</span><button type="button" id="heropause" class="pause">Pause</button></figcaption>
  </figure>
 </div></section>
 
@@ -74,11 +74,8 @@
   <div><h3>Lay out the cabinet</h3><p>Place devices on the mounting plate with rails and ducts, check for clashes, size the enclosure, and route wires through the ducts to get cut lengths.</p></div>
   <figure class="sheet"><video id="cabclip" muted playsinline preload="auto" poster="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" aria-label="Recorded from KoperCAD: a 3D view of a populated control cabinet with DIN rails, drives, power supplies and terminals, turning slightly."><source src="assets/media/cabinet-3d.mp4" type="video/mp4"></video><figcaption><span>Cabinet, 3D view</span><span>recorded from the program</span><button type="button" id="cabreplay" class="pause">Replay</button></figcaption></figure>
  </div>
- <div class="row">
-  <div><h3>See it in 3D, and see the heat and airflow</h3><p>Orbit the cabinet, measure, cut a section, open the door. A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Results are models, labelled as estimates.</p></div>
-  <figure class="sheet"><video id="heatclip" muted loop playsinline preload="metadata" poster="assets/media/heat-airflow-poster.webp" width="1504" height="1216" aria-label="Recorded from KoperCAD: air streamlines from a filter fan at the bottom of a cabinet to a grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video><figcaption><span>Heat and airflow</span><span>recorded from the program</span><button type="button" id="heatpause" class="pause">Pause</button></figcaption></figure>
- </div>
  <ul class="plain" style="margin-top:3.5rem">
+  <li><b>See the heat and airflow</b>: orbit the cabinet in 3D, measure, cut a section, open the door. A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Results are models, labelled as estimates.</li>
   <li><b>Simulate live</b>: contactors, timers, lamps and motors behave, and you can try fault scenarios. The crane example couples drives and motors to a 3D hoist.</li>
   <li><b>Check</b> the design against selected IEC 60204-1, NFPA 79 and UL 508A rules, with wire sizing and protection.</li>
   <li><b>Hand over</b> a drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and drilling template.</li>
@@ -119,7 +116,7 @@
 </div></footer>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-[['heroclip','heropause'],['heatclip','heatpause']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
+[['heroclip','heropause']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
 function sync(){b.textContent=v.paused?'Play':'Pause'}
 b.addEventListener('click',function(){v.paused?v.play():v.pause()});v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();
 if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){if(!v.dataset.manual)v.play().catch(function(){})}else v.pause()})},{threshold:.3}).observe(v)}
