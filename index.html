@@ -72,7 +72,13 @@
  </div>
  <div class="row flip">
   <div><h3>Lay out the cabinet</h3><p>Place devices on the mounting plate with rails and ducts, check for clashes, size the enclosure, and route wires through the ducts to get cut lengths.</p></div>
-  <figure class="sheet"><video id="cabclip" muted playsinline preload="auto" poster="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" aria-label="Recorded from KoperCAD: a 3D view of a populated control cabinet with DIN rails, drives, power supplies and terminals, turning slightly."><source src="assets/media/cabinet-3d.mp4" type="video/mp4"></video><figcaption><span>Cabinet, 3D view</span><span>recorded from the program</span><button type="button" id="cabreplay" class="pause">Replay</button></figcaption></figure>
+  <figure class="sheet cab3d" id="cab3d" data-src="assets/media/cabinet.glb" data-module="assets/js/cabinet-viewer.js">
+   <div class="cab3d-stage" tabindex="0" role="group" aria-label="Interactive 3D model of a populated control cabinet, exported from KoperCAD. Drag to turn it, scroll or pinch to zoom, right-drag to move, arrow keys also work.">
+    <img class="cab3d-poster" src="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" loading="lazy" alt="A populated control cabinet in 3D with DIN rails, drives, power supplies and terminals, captured from KoperCAD.">
+    <span class="cab3d-hint" aria-hidden="true">Drag to turn · scroll to zoom</span>
+   </div>
+   <figcaption><span>Cabinet in 3D</span><span>exported from the program</span><button type="button" class="pause" data-cab3d-reset hidden>Reset view</button></figcaption>
+  </figure>
  </div>
  <div class="row">
   <div><h3>See it in 3D, and see the heat and airflow</h3><p>Orbit the cabinet, measure, cut a section, open the door. A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Results are models, labelled as estimates.</p></div>
@@ -127,9 +133,15 @@ else if(!reduce){v.play().catch(function(){})}});})();
 </script>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-[['cabclip','cabreplay'],['drawclip','drawreplay']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
+[['drawclip','drawreplay']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
 b.addEventListener('click',function(){v.currentTime=0;v.play().catch(function(){})});
 if(!reduce&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){v.play().catch(function(){});o.disconnect()}},{threshold:.5});o.observe(v)}});})();
+</script>
+<script>
+(function(){var f=document.getElementById('cab3d');if(!f||!('IntersectionObserver' in window))return;
+var go=function(){var c=document.createElement('canvas');if(!(c.getContext('webgl2')||c.getContext('webgl')))return;
+import('/'+f.dataset.module).then(function(m){return m.mount(f,f.dataset.src)}).then(function(){f.querySelector('[data-cab3d-reset]').hidden=false;if(matchMedia('(pointer:coarse)').matches)f.querySelector('.cab3d-hint').textContent='Drag to turn · pinch to zoom'}).catch(function(){f.classList.add('is-static')})};
+var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();go()}},{rootMargin:'300px'});o.observe(f)})();
 </script>
 </body>
 </html>
