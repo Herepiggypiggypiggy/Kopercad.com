@@ -74,6 +74,10 @@
   <div><h3>Lay out the cabinet</h3><p>Place devices on the mounting plate with rails and ducts, check for clashes, size the enclosure, and route wires through the ducts to get cut lengths.</p></div>
   <figure class="sheet"><video id="cabclip" muted playsinline preload="auto" poster="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" aria-label="Recorded from KoperCAD: a 3D view of a populated control cabinet with DIN rails, drives, power supplies and terminals, turning slightly."><source src="assets/media/cabinet-3d.mp4" type="video/mp4"></video><figcaption><span>Cabinet, 3D view</span><span>recorded from the program</span><button type="button" id="cabreplay" class="pause">Replay</button></figcaption></figure>
  </div>
+ <div class="row">
+  <div><h3>Run the machine live</h3><p>Switch a drawing on and the contactors, drives and motors respond. Operate the crane example from a virtual controller and watch the hook rise in the 3D view while the schematic shows the live potentials.</p></div>
+  <figure class="sheet"><video id="cranclip" muted playsinline preload="auto" poster="assets/media/crane-live-poster.webp" width="1030" height="560" aria-label="Recorded from KoperCAD: the crane example in live mode. The hoist is driven from a virtual controller and the hook rises in the 3D view."><source src="assets/media/crane-live.mp4" type="video/mp4"></video><figcaption><span>Crane example, live</span><span>recorded from the program</span><button type="button" id="cranreplay" class="pause">Replay</button></figcaption></figure>
+ </div>
  <ul class="plain" style="margin-top:3.5rem">
   <li><b>See the heat and airflow</b>: orbit the cabinet in 3D, measure, cut a section, open the door. A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Results are models, labelled as estimates.</li>
   <li><b>Simulate live</b>: contactors, timers, lamps and motors behave, and you can try fault scenarios. The crane example couples drives and motors to a 3D hoist.</li>
@@ -124,7 +128,7 @@ else if(!reduce){v.play().catch(function(){})}});})();
 </script>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-[['cabclip','cabreplay'],['drawclip','drawreplay']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
+[['cabclip','cabreplay'],['drawclip','drawreplay'],['cranclip','cranreplay']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
 b.addEventListener('click',function(){v.currentTime=0;v.play().catch(function(){})});
 if(!reduce&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){v.play().catch(function(){});o.disconnect()}},{threshold:.5});o.observe(v)}});})();
 </script>
