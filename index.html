@@ -48,7 +48,7 @@
  </div>
  <figure class="sheet">
   <video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/heat-airflow-poster.webp" width="1280" height="1216" aria-label="Recorded from KoperCAD: a heat and airflow simulation of a populated control cabinet. Streamlines run from the filter fan at the bottom to the grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video>
-  <figcaption><span>Heat and airflow simulation (model)</span><span>recorded from the program</span><button type="button" id="heropause" class="pause">Pause</button></figcaption>
+  <figcaption><span>Heat and airflow simulation (model)</span><span>recorded from the program</span></figcaption>
  </figure>
 </div></section>
 
@@ -122,11 +122,9 @@
 </div></footer>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-[['heroclip','heropause']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
-function sync(){b.textContent=v.paused?'Play':'Pause'}
-b.addEventListener('click',function(){v.paused?v.play():v.pause()});v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();
-if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){if(!v.dataset.manual)v.play().catch(function(){})}else v.pause()})},{threshold:.3}).observe(v)}
-else if(!reduce){v.play().catch(function(){})}});})();
+var v=document.getElementById('heroclip');if(v){
+if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)v.play().catch(function(){});else v.pause()})},{threshold:.3}).observe(v)}
+else if(!reduce){v.play().catch(function(){})}}})();
 </script>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
