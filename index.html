@@ -118,7 +118,7 @@
 </main>
 <footer><div class="wrap">
  <span>© 2026 KoperVonk</span>
- <span><a href="/install/">Install</a> · <a href="/features/">Features</a> · <a href="/open-source-electrical-cad/">Open source electrical CAD</a> · <a href="/eplan-alternative/">EPLAN alternative</a> · <a href="/autocad-electrical-alternative/">AutoCAD Electrical alternative</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a></span>
+ <span><a href="/install/">Install</a> · <a href="/features/">Features</a> · <a href="/open-source-electrical-cad/">Open source electrical CAD</a> · <a href="/eplan-alternative/">EPLAN alternative</a> · <a href="/autocad-electrical-alternative/">AutoCAD Electrical alternative</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a> · <a href="/privacy/">Privacy</a></span>
 </div></footer>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -138,5 +138,6 @@ var go=function(){var c=document.createElement('canvas');if(!(c.getContext('webg
 import('/'+f.dataset.module).then(function(m){return m.mount(f,f.dataset.src)}).then(function(){f.querySelector('[data-cab3d-reset]').hidden=false;if(matchMedia('(pointer:coarse)').matches)f.querySelector('.cab3d-hint').textContent='Drag to turn · pinch to zoom'}).catch(function(){f.classList.add('is-static')})};
 var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();go()}},{rootMargin:'300px'});o.observe(f)})();
 </script>
+<script defer src="/assets/js/stats.js"></script>
 </body>
 </html>
