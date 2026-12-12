@@ -160,9 +160,9 @@ footer.block .wrap{padding-top:0;padding-bottom:0}
 @media (max-width:56rem){.pair.cab{grid-template-columns:1fr}}
 .hero.plain .wrap,.page .wrap{max-width:80rem}
 .hero.plain .wrap>*,.page .wrap>*{max-width:46rem}
-/* A capture rendered on pure black blends into the page: screen(black, page) is the page. */
+/* The captures keep their own dark backdrop (black, or the program's 13-15 grey). The filter lowers it a few levels and lighten keeps the page colour where the capture is darker, so no box shows. */
 .shot.bare .screen{border:0;background:transparent}
-.shot.bare video,.shot.bare img{mix-blend-mode:screen}
+.shot.bare video,.shot.bare img{filter:url(#lift);mix-blend-mode:lighten}
 
 .titleblock{background:var(--paper)}
 header.top{background:rgba(14,14,16,.94)}
