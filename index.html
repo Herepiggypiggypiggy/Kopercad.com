@@ -20,7 +20,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A motor starter schematic open in KoperCAD">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"KoperCAD","applicationCategory":"DesignApplication","operatingSystem":"Windows","description":"Local-first electrical CAD for control cabinets and machines: schematics, terminal and cable plans, cabinet layout in 3D, heat and airflow, simulation and workshop output.","url":"https://kopercad.com/","downloadUrl":"https://github.com/Herepiggypiggypiggy/kopercad/releases","license":"https://opensource.org/license/mit","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"KoperVonk","url":"https://kopercad.com/"}}
@@ -29,101 +29,123 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="lift" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="1" intercept="-0.032"/><feFuncG type="linear" slope="1" intercept="-0.032"/><feFuncB type="linear" slope="1" intercept="-0.032"/></feComponentTransfer></filter></svg>
+<div class="sheet-frame">
 <header class="top"><div class="wrap">
- <a class="brand" href="/"><img src="assets/img/icon.svg" width="28" height="28" alt=""><span>Koper<b>CAD</b></span></a>
+ <a class="brand" href="/"><img src="assets/img/icon.svg" width="30" height="30" alt=""><span>Koper<b>CAD</b></span></a>
  <nav class="main" aria-label="Main">
-  <a href="#install">Install</a><a href="#features">Features</a><a href="#join">Test and contribute</a><a class="dl" href="#install">Download</a>
+  <a href="#install">Install</a><a href="#features">What it does</a><a href="#join">Test and contribute</a><a class="dl" href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Download</a>
  </nav>
 </div></header>
 <main id="main">
-<section class="hero" style="border-top:0"><div class="wrap">
- <div>
-  <h1>Open source electrical CAD</h1>
-  <p class="lede">Schematics, cabinet layout, 3D, heat simulation and airflow (CFD), live machine simulation and workshop output in one local project. Runs on Windows without administrator rights.</p>
+<section class="hero"><div class="wrap">
+ <div class="hero-text">
+  <h1><span>Open source</span> <span>electrical CAD</span></h1>
+  <p class="lede">Draw the schematic, lay out the cabinet, look at the heat and airflow, run the machine, print the workshop pack. One project file on your own disk.</p>
   <div class="cta">
    <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Download for Windows</a>
    <a class="textlink" href="https://github.com/Herepiggypiggypiggy/kopercad">Source on GitHub</a>
   </div>
-  <p class="dlnote">KoperCAD-0.1.0-setup.exe · pre-release</p>
  </div>
- <figure class="sheet">
-  <video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/heat-airflow-poster.webp" width="1280" height="1216" aria-label="Recorded from KoperCAD: a heat and airflow simulation of a populated control cabinet. Streamlines run from the filter fan at the bottom to the grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video>
-  <figcaption><span>Heat and airflow simulation (model)</span><span>recorded from the program</span></figcaption>
+ <figure class="shot bare">
+  <div class="screen"><video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/heat-airflow-poster.webp" width="1060" height="1250" aria-label="Recorded from KoperCAD: a heat and airflow simulation of a populated control cabinet. Streamlines run from the filter fan at the bottom to the grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video></div>
+  <figcaption><span class="cap">Air through a populated cabinet seen from below, over the heat of its devices. A model, recorded from the program.</span></figcaption>
  </figure>
 </div></section>
 
-<section id="install"><div class="wrap">
- <h2>Install without an administrator</h2>
- <p class="intro">Everything goes under your user profile. Nothing touches Program Files, the machine-wide registry or services, so a standard Windows account is enough. No account to create, no cloud service.</p>
- <ol class="steps">
-  <li><h3>Download</h3><p>Get <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the Releases page. Check it against <code>SHA256SUMS</code> there.</p></li>
-  <li><h3>Run the installer</h3><p>The files are not code-signed yet, so Windows SmartScreen asks once: choose More info, then Run anyway.</p></li>
-  <li><h3>Open an example</h3><p>On the start screen, choose Open example and pick the motor starter. Press Ctrl+K to search every command.</p></li>
- </ol>
- <p class="hash"><a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases on GitHub</a></p>
+<section class="part" id="install"><div class="wrap">
+ <h2>Install</h2>
+ <div class="body">
+  <p class="big">Get <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the Releases page and check it against <code>SHA256SUMS</code>.</p>
+  <p>The files are not code-signed yet, so Windows SmartScreen asks once. Choose More info, then Run anyway.</p>
+  <p>Everything is written under your user profile. Nothing touches Program Files, the machine-wide registry or services, so a standard account is enough. There is no account to create and no cloud service.</p>
+  <p>On the start screen choose Open example and pick the motor starter. Ctrl+K searches every command. <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases on GitHub</a>.</p>
+ </div>
 </div></section>
 
-<section id="features"><div class="wrap">
- <h2>One project, from first sketch to handover</h2>
- <p class="intro">The schematic is the single source of truth. Tags, cross references, wire lists and the cabinet all read from it, so they cannot drift apart.</p>
- <div class="row">
-  <div><h3>Draw with the keyboard</h3><p>IEC 60617 symbols, IEC 81346 tags (<code>=plant +location -device</code>), automatic wire numbers and potentials, cross references and terminal strips.</p><p>Press Q to place, W to wire, R to rotate, Ctrl+D to duplicate and continue a pattern.</p></div>
-  <figure class="sheet"><video id="drawclip" muted playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video><figcaption><span>Place by keyboard</span><span>recorded from the program</span><button type="button" id="drawreplay" class="pause">Replay</button></figcaption></figure>
- </div>
- <div class="row flip">
-  <div><h3>Lay out the cabinet</h3><p>Place devices on the mounting plate with rails and ducts, check for clashes, size the enclosure, and route wires through the ducts to get cut lengths.</p></div>
-  <figure class="sheet cab3d" id="cab3d" data-src="assets/media/cabinet.glb" data-module="assets/js/cabinet-viewer.js">
-   <div class="cab3d-stage" tabindex="0" role="group" aria-label="Interactive 3D model of a populated control cabinet, exported from KoperCAD. Drag to turn it, scroll or pinch to zoom, right-drag to move, arrow keys also work.">
-    <img class="cab3d-poster" draggable="false" src="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" loading="lazy" alt="A populated control cabinet in 3D with DIN rails, drives, power supplies and terminals, captured from KoperCAD.">
-    <span class="cab3d-hint" aria-hidden="true">Drag to turn · scroll to zoom</span>
+<section class="part" id="features"><div class="wrap">
+ <h2>What it does</h2>
+ <div class="body">
+  <p class="big">The schematic is the single source of truth. Tags, cross references, wire lists and the cabinet all read from it, so they cannot drift apart.</p>
+
+  <div class="pair draw">
+   <div>
+    <h3>Draw with the keyboard</h3>
+    <p>IEC 60617 symbols and IEC 81346 tags (<code>=plant +location -device</code>). Wire numbers, potentials, cross references and terminal strips follow the drawing.</p>
+    <ul class="keys"><li><span>Place a symbol</span><kbd>Q</kbd></li><li><span>Wire</span><kbd>W</kbd></li><li><span>Rotate</span><kbd>R</kbd></li><li><span>Duplicate and continue a pattern</span><kbd>Ctrl+D</kbd></li></ul>
    </div>
-   <figcaption><span>Cabinet in 3D</span><span>exported from the program</span><button type="button" class="pause" data-cab3d-reset hidden>Reset view</button></figcaption>
+   <figure class="shot bare">
+    <div class="screen"><video id="drawclip" muted playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video></div>
+    <figcaption><span class="cap">Three symbols placed and wired from the keyboard. Recorded from the program.</span><button type="button" id="drawreplay" class="pause">Replay</button></figcaption>
+   </figure>
+  </div>
+
+  <div class="pair cab">
+   <figure class="shot cab3d" id="cab3d" data-src="assets/media/cabinet.glb" data-module="assets/js/cabinet-viewer.js">
+    <div class="cab3d-stage screen" tabindex="0" role="group" aria-label="Interactive 3D model of a populated control cabinet, exported from KoperCAD. Drag to turn it, scroll or pinch to zoom, right-drag to move, arrow keys also work.">
+     <img class="cab3d-poster" draggable="false" src="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" loading="lazy" alt="A populated control cabinet in 3D with DIN rails, drives, power supplies and terminals, captured from KoperCAD.">
+     <span class="cab3d-hint" aria-hidden="true">Drag to turn · scroll to zoom</span>
+    </div>
+    <figcaption><span class="cap">The cabinet exported from the program. Turn it yourself.</span><button type="button" class="pause" data-cab3d-reset hidden>Reset view</button></figcaption>
+   </figure>
+   <div>
+    <h3>Lay out the cabinet</h3>
+    <p>Place devices on the mounting plate with rails and ducts, check for clashes and size the enclosure. Route the wires through the ducts to get cut lengths.</p>
+   </div>
+  </div>
+
+  <figure class="shot bare crane">
+   <div class="screen"><video id="craneclip" muted loop playsinline preload="metadata" poster="assets/media/crane-3axes-poster.webp" width="720" height="360" aria-label="Recorded from KoperCAD: the crane example in the 3D window while the keyboard holds the hoist, the bridge and the trolley at the same time."><source src="assets/media/crane-3axes.mp4" type="video/mp4"></video></div>
+   <figcaption><span class="cap">The crane example in live view: bridge, trolley and hoist driven together from the keyboard, thirty seconds at real speed. A model, not a measurement.</span></figcaption>
   </figure>
+
+  <table class="list">
+   <tr><th>Heat and airflow</th><td>A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Orbit the cabinet, measure, cut a section, open the door. Results are models and are labelled as estimates.</td></tr>
+   <tr><th>Simulation</th><td>Contactors, timers, lamps and motors behave, and you can inject faults. In the crane example, drives and motors move a 3D hoist.</td></tr>
+   <tr><th>Checks</th><td>Selected rules from IEC 60204-1, NFPA 79 and UL 508A, with wire sizing and protection. Not a certification.</td></tr>
+   <tr><th>Handover</th><td>Drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and a drilling template.</td></tr>
+   <tr><th>Lessons</th><td>Built into the program, and they check your work.</td></tr>
+  </table>
  </div>
- <div class="row">
-  <div><h3>Run the machine live</h3><p>Switch on the live view of the crane example and drive it from the controller: bridge, trolley and hoist travel together, tens of seconds of real crane speed. Hold keys on the keyboard, or use the on-screen controller or a gamepad. Results are a model, not a measurement.</p></div>
-  <figure class="sheet"><video id="craneclip" muted loop playsinline preload="metadata" poster="assets/media/crane-3axes-poster.webp" width="720" height="360" aria-label="Recorded from KoperCAD: the crane example in the 3D window while the keyboard holds the hoist, the bridge and the trolley at the same time."><source src="assets/media/crane-3axes.mp4" type="video/mp4"></video><figcaption><span>Crane: bridge, trolley and hoist together</span><span>recorded from the program, real speed, 30 s</span></figcaption></figure>
- </div>
- <ul class="plain" style="margin-top:3.5rem">
-  <li><b>See the heat and airflow</b>: orbit the cabinet in 3D, measure, cut a section, open the door. A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Results are models, labelled as estimates.</li>
-  <li><b>Simulate live</b>: contactors, timers, lamps and motors behave, and you can try fault scenarios. The crane example couples drives and motors to a 3D hoist.</li>
-  <li><b>Check</b> the design against selected IEC 60204-1, NFPA 79 and UL 508A rules, with wire sizing and protection.</li>
-  <li><b>Hand over</b> a drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and drilling template.</li>
-  <li><b>Learn</b> inside the program with lessons that check your work.</li>
- </ul>
 </div></section>
 
-<section id="join"><div class="wrap">
- <h2>Early test users and contributors</h2>
- <p class="intro">KoperCAD is a pre-release and has not yet been proven in daily professional use on Windows. Real projects on real machines find what automated tests cannot.</p>
- <div class="cols">
-  <div>
-   <h3>Test it</h3>
-   <ul>
-    <li><b>Open the examples</b> and work through a lesson.</li>
-    <li><b>Draw a small real job</b> and note where it stops you.</li>
-    <li><b>Tell us your setup</b> when something fails: Windows version, graphics card, screen scaling.</li>
-   </ul>
-   <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">Report a problem</a>
+<section class="part" id="join"><div class="wrap">
+ <h2>Test and contribute</h2>
+ <div class="body">
+  <p class="big">KoperCAD is a pre-release and has not been proven in daily professional use on Windows. Real projects on real machines find what automated tests cannot.</p>
+  <div class="two">
+   <div>
+    <h3>Testing</h3>
+    <ul>
+     <li>Open the examples and work through a lesson.</li>
+     <li>Draw a small real job and note where it stops you.</li>
+     <li>When something fails, say which Windows version, graphics card and screen scaling you have.</li>
+    </ul>
+    <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">Report a problem</a>
+   </div>
+   <div>
+    <h3>Code</h3>
+    <ul>
+     <li>Rust. Build with <code>cargo build</code>, then format, lint and test before you open a pull request.</li>
+     <li>One area per pull request, so it can be reviewed quickly.</li>
+     <li>Add-ons are <code>.kcaddon</code> packages that extend the program without touching its core.</li>
+    </ul>
+    <a class="btn" href="https://github.com/Herepiggypiggypiggy/kopercad">Read the source</a>
+   </div>
   </div>
-  <div>
-   <h3>Contribute</h3>
-   <ul>
-    <li><b>Code</b> is Rust. Build with <code>cargo build</code>; format, lint and test before you open a pull request.</li>
-    <li><b>One area per pull request</b>, so it can be reviewed quickly.</li>
-    <li><b>Add-ons</b> are <code>.kcaddon</code> packages that extend the program without touching its core.</li>
-    <li><b>Licence:</b> MIT or Apache-2.0, as you prefer. Copyright KoperVonk.</li>
-   </ul>
-   <a class="btn" href="https://github.com/Herepiggypiggypiggy/kopercad">Read the source</a>
-  </div>
+  <p class="contact">Want a feature built for your own workflow, or just a friendly word? Write to <a href="mailto:tadjiro@velzel.com">tadjiro@velzel.com</a>.</p>
  </div>
- <p class="contact">Want a feature built for your own workflow, or just a friendly word? Write to <a href="mailto:tadjiro@velzel.com">tadjiro@velzel.com</a>. Custom feature requests are welcome, and so is anything else.</p>
 </div></section>
 </main>
-<footer><div class="wrap">
- <span>© 2026 KoperVonk</span>
- <span><a href="/install/">Install</a> · <a href="/features/">Features</a> · <a href="/open-source-electrical-cad/">Open source electrical CAD</a> · <a href="/eplan-alternative/">EPLAN alternative</a> · <a href="/autocad-electrical-alternative/">AutoCAD Electrical alternative</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a> · <a href="/privacy/">Privacy</a></span>
-</div></footer>
+<footer class="block"><div class="wrap"><div class="titleblock">
+ <div class="wide"><span>Project</span><b>KoperCAD</b></div>
+ <div><span>Maker</span>KoperVonk</div>
+ <div><span>Licence</span>MIT or Apache-2.0</div>
+ <div class="wide"><span>Pages</span><div class="links"><a href="/install/">Install</a><a href="/features/">Features</a><a href="/privacy/">Privacy</a></div></div>
+ <div class="wide"><span>Source</span><div class="links"><a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a><a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a></div></div>
+ <div class="full"><span>Compared with</span><div class="links"><a href="/open-source-electrical-cad/">Open source electrical CAD</a><a href="/eplan-alternative/">EPLAN</a><a href="/autocad-electrical-alternative/">AutoCAD Electrical</a></div></div>
+</div></div></footer>
+</div>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 [document.getElementById('heroclip'),document.getElementById('craneclip')].forEach(function(v){if(!v)return;
