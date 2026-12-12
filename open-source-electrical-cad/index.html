@@ -6,7 +6,7 @@
 <title>Open source electrical CAD software for control cabinets | KoperCAD</title>
 <meta name="description" content="KoperCAD is open source electrical CAD for control cabinets and machines: schematics, 3D cabinet layout, wire routing, heat and workshop output. MIT or Apache-2.0, no admin rights.">
 <link rel="canonical" href="https://kopercad.com/open-source-electrical-cad/">
-<meta name="theme-color" content="#0e0e10">
+<meta name="theme-color" content="#eceeea">
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -17,25 +17,26 @@
 <meta property="og:url" content="https://kopercad.com/open-source-electrical-cad/">
 <meta property="og:image" content="https://kopercad.com/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/assets/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an open source electrical CAD program for control cabinets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. KoperCAD is open source under MIT or Apache-2.0, written in Rust, and covers schematics, cabinet layout in 3D, wire routing, heat, simulation and workshop output."}}, {"@type": "Question", "name": "Is KoperCAD free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to use, including commercially, under the MIT or Apache-2.0 licence, as you prefer."}}, {"@type": "Question", "name": "Does it need administrator rights?", "acceptedAnswer": {"@type": "Answer", "text": "No. It installs and updates under your user profile, so a standard Windows account is enough."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A project is one SQLite file on your disk. There is no account and no cloud service."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="sheet-frame">
 <header class="top"><div class="wrap">
- <a class="brand" href="/"><img src="/assets/img/icon.svg" width="28" height="28" alt=""><span>Koper<b>CAD</b></span></a>
+ <a class="brand" href="/"><img src="/assets/img/icon.svg" width="30" height="30" alt=""><span>Koper<b>CAD</b></span></a>
  <nav class="main" aria-label="Main">
-  <a href="/#install">Install</a><a href="/#features">Features</a><a href="/#join">Test and contribute</a><a class="dl" href="/#install">Download</a>
+  <a href="/#install">Install</a><a href="/#features">What it does</a><a href="/#join">Test and contribute</a><a class="dl" href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Download</a>
  </nav>
 </div></header>
 <main id="main">
-<section class="hero" style="border-top:0;padding-bottom:1rem"><div class="wrap" style="display:block;max-width:48rem">
+<section class="hero plain"><div class="wrap">
  <h1>Open source electrical CAD software</h1>
  <p class="lede">KoperCAD is open source electrical CAD for people who design control cabinets and machines. One local project carries the design from the first schematic to the drilling template.</p>
  <div class="cta"><a class="btn primary" href="/#install">Install KoperCAD</a><a class="textlink" href="https://github.com/Herepiggypiggypiggy/kopercad">Source on GitHub</a></div>
 </div></section>
-<section style="border-top:0;padding-top:2rem"><div class="wrap prose">
+<section class="page"><div class="wrap prose">
 <h2>Why open source</h2><p>The source is on GitHub under MIT or Apache-2.0, copyright KoperVonk. You can read it, build it, change it and use it commercially. Python is available as a scripting layer, and add-ons are <code>.kcaddon</code> packages that extend the program without touching its core.</p><p>Everything runs on your machine. A project is a single SQLite file, so it is easy to back up, diff and keep under your own control.</p><h2>What you get</h2>
 <ul class="plain">
 <li><b>Schematics</b> with IEC 60617 symbols and IEC 81346 tags (<code>=plant +location -device</code>), automatic wire numbers and potentials, cross references, terminal strips and cables.</li>
@@ -53,10 +54,15 @@
 <p>Download the installer or the portable zip from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a>. It installs for your own user account, so no administrator rights are needed, and the program works fully offline with no account.</p><h2>Questions</h2><h3>Is there an open source electrical CAD program for control cabinets?</h3><p>Yes. KoperCAD is open source under MIT or Apache-2.0, written in Rust, and covers schematics, cabinet layout in 3D, wire routing, heat, simulation and workshop output.</p><h3>Is KoperCAD free?</h3><p>Yes. It is free to use, including commercially, under the MIT or Apache-2.0 licence, as you prefer.</p><h3>Does it need administrator rights?</h3><p>No. It installs and updates under your user profile, so a standard Windows account is enough.</p><h3>Does it work offline?</h3><p>Yes. A project is one SQLite file on your disk. There is no account and no cloud service.</p>
 </div></section>
 </main>
-<footer><div class="wrap">
- <span>© 2026 KoperVonk</span>
- <span><a href="/open-source-electrical-cad/">Open source electrical CAD</a> · <a href="/eplan-alternative/">EPLAN alternative</a> · <a href="/autocad-electrical-alternative/">AutoCAD Electrical alternative</a> · <a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a> · <a href="/privacy/">Privacy</a></span>
-</div></footer>
+<footer class="block"><div class="wrap"><div class="titleblock">
+ <div class="wide"><span>Project</span><b>KoperCAD</b></div>
+ <div><span>Maker</span>KoperVonk</div>
+ <div><span>Licence</span>MIT or Apache-2.0</div>
+ <div class="wide"><span>Pages</span><div class="links"><a href="/install/">Install</a><a href="/features/">Features</a><a href="/privacy/">Privacy</a></div></div>
+ <div class="wide"><span>Source</span><div class="links"><a href="https://github.com/Herepiggypiggypiggy/kopercad">GitHub</a><a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases</a></div></div>
+ <div class="full"><span>Compared with</span><div class="links"><a href="/open-source-electrical-cad/">Open source electrical CAD</a><a href="/eplan-alternative/">EPLAN</a><a href="/autocad-electrical-alternative/">AutoCAD Electrical</a></div></div>
+</div></div></footer>
+</div>
 <script defer src="/assets/js/stats.js"></script>
 </body>
 </html>
