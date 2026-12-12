@@ -41,7 +41,8 @@ nav.main a.dl{border-bottom-color:var(--copper);color:var(--copper-hi)}
 
 /* headings */
 h1,h2,h3{font-family:var(--lead);font-weight:700;line-height:1;margin:0;text-transform:uppercase;letter-spacing:.015em}
-h1{font-size:clamp(3.4rem,8.2vw,7.2rem);line-height:.92;letter-spacing:0}
+h1{font-size:clamp(2.6rem,6.2vw,6rem);line-height:.95;letter-spacing:0}
+h1 span{display:block;white-space:nowrap}
 h2{font-size:1.9rem}
 h3{font-size:1.35rem;margin-bottom:.45rem}
 code,.mono{font-family:"Plex Mono",ui-monospace,monospace;font-size:.82em;background:var(--paper2);color:var(--ink);padding:.05em .3em}
