@@ -75,7 +75,6 @@
   <figure class="sheet cab3d" id="cab3d" data-src="assets/media/cabinet.glb" data-module="assets/js/cabinet-viewer.js">
    <div class="cab3d-stage" tabindex="0" role="group" aria-label="Interactive 3D model of a populated control cabinet, exported from KoperCAD. Drag to turn it, scroll or pinch to zoom, right-drag to move, arrow keys also work.">
     <img class="cab3d-poster" draggable="false" src="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" loading="lazy" alt="A populated control cabinet in 3D with DIN rails, drives, power supplies and terminals, captured from KoperCAD.">
-    <span class="cab3d-note" hidden></span>
     <span class="cab3d-hint" aria-hidden="true">Drag to turn · scroll to zoom</span>
    </div>
    <figcaption><span>Cabinet in 3D</span><span>exported from the program</span><button type="button" class="pause" data-cab3d-reset hidden>Reset view</button></figcaption>
@@ -140,8 +139,9 @@ if(!reduce&&'IntersectionObserver' in window){var o=new IntersectionObserver(fun
 <script>
 (function(){var f=document.getElementById('cab3d');if(!f||!('IntersectionObserver' in window))return;
 f.addEventListener('dragstart',function(e){e.preventDefault()});
-var fail=function(why){var c=f.querySelector('canvas');if(c)c.remove();f.classList.remove('is-live');f.classList.add('is-static');var n=f.querySelector('.cab3d-note');n.textContent='Interactive 3D could not start in this browser ('+why+'). Showing a picture.';n.hidden=false;console.error('cab3d',why)};
-var go=function(){var c=document.createElement('canvas');if(!(c.getContext('webgl2')||c.getContext('webgl')))return fail('WebGL is off');
+var fail=function(why){var c=f.querySelector('canvas');if(c)c.remove();f.classList.remove('is-live');console.warn('cab3d: no WebGL view ('+why+'), using the turntable');
+import('/assets/js/cabinet-turntable.js?v=1').then(function(m){return m.mount(f)}).then(function(){f.querySelector('[data-cab3d-reset]').hidden=false;f.querySelector('.cab3d-hint').textContent=matchMedia('(pointer:coarse)').matches?'Drag to turn · pinch to zoom':'Drag to turn · scroll to zoom'}).catch(function(e){f.classList.add('is-static');console.error('cab3d',e)})};
+var go=function(){var c=document.createElement('canvas'),ok=false;try{ok=!!(c.getContext('webgl2')||c.getContext('webgl')||c.getContext('experimental-webgl'))}catch(e){}if(!ok)return fail('WebGL is off');
 import('/'+f.dataset.module+'?v=2').then(function(m){return m.mount(f,f.dataset.src,{fallback:'assets/media/cabinet-plain.glb'})}).then(function(){f.querySelector('[data-cab3d-reset]').hidden=false;if(matchMedia('(pointer:coarse)').matches)f.querySelector('.cab3d-hint').textContent='Drag to turn · pinch to zoom'}).catch(function(e){fail(String(e&&e.message||e).slice(0,80))})};
 var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();go()}},{rootMargin:'300px'});o.observe(f)})();
 </script>
