@@ -92,7 +92,10 @@ table.list td{max-width:38rem}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;margin-top:2rem}
 .two ul{margin:0;padding:0 0 0 1.1rem}
 .two li{margin-bottom:.5rem}
-.contact{margin:2.5rem 0 0;padding-top:1.2rem;border-top:1px solid var(--faint);max-width:40rem}
+.contact{margin:0}
+.two>div{display:flex;flex-direction:column;align-items:flex-start}
+.two ul{margin-bottom:1.5rem}
+.two .btn{margin-top:auto}
 
 /* inner pages */
 .page{padding:3rem 0 4rem}
@@ -162,7 +165,7 @@ footer.block .wrap{padding-top:0;padding-bottom:0}
 .hero.plain .wrap>*,.page .wrap>*{max-width:46rem}
 /* The captures keep their own dark backdrop (black, or the program's 13-15 grey). The filter lowers it a few levels and lighten keeps the page colour where the capture is darker, so no box shows. */
 .shot.bare .screen{border:0;background:transparent}
-.shot.bare video,.shot.bare img{filter:url(#lift);mix-blend-mode:lighten}
+
 
 .titleblock{background:var(--paper)}
 header.top{background:rgba(14,14,16,.94)}
