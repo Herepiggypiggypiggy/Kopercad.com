@@ -49,7 +49,7 @@ code,.mono{font-family:"Plex Mono",ui-monospace,monospace;font-size:.82em;backgr
 
 /* home: hero */
 .hero{padding:3rem 0 3.5rem;border-bottom:1px solid var(--rule)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,7fr);gap:3rem;align-items:end}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,7fr);gap:3rem;align-items:center}
 .hero-text{padding-bottom:.5rem}
 .lede{font-size:1.3rem;line-height:1.5;max-width:31rem;margin:1.6rem 0 1.6rem;text-wrap:pretty}
 .cta{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center}
