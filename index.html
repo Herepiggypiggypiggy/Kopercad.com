@@ -74,8 +74,7 @@
     <ul class="keys"><li><span>Place a symbol</span><kbd>Q</kbd></li><li><span>Wire</span><kbd>W</kbd></li><li><span>Rotate</span><kbd>R</kbd></li><li><span>Duplicate and continue a pattern</span><kbd>Ctrl+D</kbd></li></ul>
    </div>
    <figure class="shot bare">
-    <div class="screen"><video id="drawclip" muted playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video></div>
-    <figcaption><span class="cap">Three symbols placed and wired from the keyboard. Recorded from the program.</span><button type="button" id="drawreplay" class="pause">Replay</button></figcaption>
+    <div class="screen"><video id="drawclip" muted loop playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video></div>
    </figure>
   </div>
 
@@ -147,15 +146,9 @@
 </div>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-[document.getElementById('heroclip'),document.getElementById('craneclip')].forEach(function(v){if(!v)return;
+[document.getElementById('heroclip'),document.getElementById('craneclip'),document.getElementById('drawclip')].forEach(function(v){if(!v)return;
 if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)v.play().catch(function(){});else v.pause()})},{threshold:.3}).observe(v)}
 else if(!reduce){v.play().catch(function(){})}});})();
-</script>
-<script>
-(function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-[['drawclip','drawreplay']].forEach(function(ids){var v=document.getElementById(ids[0]),b=document.getElementById(ids[1]);if(!v||!b)return;
-b.addEventListener('click',function(){v.currentTime=0;v.play().catch(function(){})});
-if(!reduce&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){v.play().catch(function(){});o.disconnect()}},{threshold:.5});o.observe(v)}});})();
 </script>
 <script>
 (function(){var f=document.getElementById('cab3d');if(!f||!('IntersectionObserver' in window))return;
