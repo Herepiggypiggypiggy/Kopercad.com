@@ -80,8 +80,8 @@ section.part>.wrap>h2{position:sticky;top:1rem;align-self:start}
 .keys{margin:1.2rem 0 0;padding:0;list-style:none;max-width:24rem}
 .keys li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-bottom:1px solid var(--faint)}
 .keys kbd{font:400 .9rem/1.4 "Plex Mono",monospace;border:1px solid var(--rule);padding:0 .45rem;background:var(--paper2);white-space:nowrap}
-.cab3d{max-width:42rem}
-.crane{max-width:100%}
+.cab3d{max-width:none}
+.crane{max-width:54rem}
 
 table.list{width:100%;border-collapse:collapse;margin-top:3.5rem;font-size:1.05rem}
 table.list th,table.list td{text-align:left;vertical-align:top;padding:.8rem 1.2rem .8rem 0;border-top:1px solid var(--rule)}
@@ -170,3 +170,12 @@ footer.block .wrap{padding-top:0;padding-bottom:0}
 .titleblock{background:var(--paper)}
 header.top{background:rgba(14,14,16,.94)}
 .shot.cab3d .screen{border:0;background:transparent}
+
+section.stage{padding:3.25rem 0;border-bottom:1px solid var(--rule)}
+.stage-head{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:2rem;align-items:baseline;margin-bottom:1.75rem}
+.stage-head p{margin:0;font-size:1.3rem;line-height:1.45;max-width:42rem;text-wrap:pretty}
+.stage .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem;align-items:center}
+.stage .split .copy p{max-width:34rem}
+.stage .split figure{justify-self:center;width:100%;max-width:34rem}
+.cab3d-stage{aspect-ratio:1200/720}
+@media (max-width:56rem){.stage-head,.stage .split{grid-template-columns:1fr;gap:1.25rem}.cab3d-stage{aspect-ratio:4/5}}

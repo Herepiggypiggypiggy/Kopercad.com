@@ -47,7 +47,7 @@
   </div>
  </div>
  <figure class="shot bare">
-  <div class="screen"><video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/heat-airflow-poster.webp" width="1060" height="1250" aria-label="Recorded from KoperCAD: a heat and airflow simulation of a populated control cabinet. Streamlines run from the filter fan at the bottom to the grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video></div>
+  <div class="screen"><video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/heat-airflow-poster.webp" width="1360" height="1592" aria-label="Recorded from KoperCAD: a heat and airflow simulation of a populated control cabinet. Streamlines run from the filter fan at the bottom to the grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video></div>
   <figcaption><span class="cap">Air through a populated cabinet seen from below, over the heat of its devices. A model, recorded from the program.</span></figcaption>
  </figure>
 </div></section>
@@ -66,37 +66,6 @@
  <h2>What it does</h2>
  <div class="body">
   <p class="big">The schematic is the single source of truth. Tags, cross references, wire lists and the cabinet all read from it, so they cannot drift apart.</p>
-
-  <div class="pair draw">
-   <div>
-    <h3>Draw with the keyboard</h3>
-    <p>IEC 60617 symbols and IEC 81346 tags (<code>=plant +location -device</code>). Wire numbers, potentials, cross references and terminal strips follow the drawing.</p>
-    <ul class="keys"><li><span>Place a symbol</span><kbd>Q</kbd></li><li><span>Wire</span><kbd>W</kbd></li><li><span>Rotate</span><kbd>R</kbd></li><li><span>Duplicate and continue a pattern</span><kbd>Ctrl+D</kbd></li></ul>
-   </div>
-   <figure class="shot bare">
-    <div class="screen"><video id="drawclip" muted loop playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video></div>
-   </figure>
-  </div>
-
-  <div class="pair cab">
-   <figure class="shot cab3d" id="cab3d" data-src="assets/media/cabinet.glb" data-module="assets/js/cabinet-viewer.js">
-    <div class="cab3d-stage screen" tabindex="0" role="group" aria-label="Interactive 3D model of a populated control cabinet, exported from KoperCAD. Drag to turn it, scroll or pinch to zoom, right-drag to move, arrow keys also work.">
-     <img class="cab3d-poster" draggable="false" src="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" loading="lazy" alt="A populated control cabinet in 3D with DIN rails, drives, power supplies and terminals, captured from KoperCAD.">
-     <span class="cab3d-hint" aria-hidden="true">Drag to turn · scroll to zoom</span>
-    </div>
-    <figcaption><span class="cap">The cabinet exported from the program. Turn it yourself.</span><button type="button" class="pause" data-cab3d-reset hidden>Reset view</button></figcaption>
-   </figure>
-   <div>
-    <h3>Lay out the cabinet</h3>
-    <p>Place devices on the mounting plate with rails and ducts, check for clashes and size the enclosure. Route the wires through the ducts to get cut lengths.</p>
-   </div>
-  </div>
-
-  <figure class="shot bare crane">
-   <div class="screen"><video id="craneclip" muted loop playsinline preload="metadata" poster="assets/media/crane-3axes-poster.webp" width="720" height="360" aria-label="Recorded from KoperCAD: the crane example in the 3D window while the keyboard holds the hoist, the bridge and the trolley at the same time."><source src="assets/media/crane-3axes.mp4" type="video/mp4"></video></div>
-   <figcaption><span class="cap">The crane example in live view: bridge, trolley and hoist driven together from the keyboard, thirty seconds at real speed. A model, not a measurement.</span></figcaption>
-  </figure>
-
   <table class="list">
    <tr><th>Heat and airflow</th><td>A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Orbit the cabinet, measure, cut a section, open the door. Results are models and are labelled as estimates.</td></tr>
    <tr><th>Simulation</th><td>Contactors, timers, lamps and motors behave, and you can inject faults. In the crane example, drives and motors move a 3D hoist.</td></tr>
@@ -104,7 +73,44 @@
    <tr><th>Handover</th><td>Drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and a drilling template.</td></tr>
    <tr><th>Lessons</th><td>Built into the program, and they check your work.</td></tr>
   </table>
+
  </div>
+</div></section>
+
+<section class="stage" id="draw"><div class="wrap">
+ <div class="split">
+  <div class="copy">
+   <h2>Draw with the keyboard</h2>
+    <p>IEC 60617 symbols and IEC 81346 tags (<code>=plant +location -device</code>). Wire numbers, potentials, cross references and terminal strips follow the drawing.</p>
+    <ul class="keys"><li><span>Place a symbol</span><kbd>Q</kbd></li><li><span>Wire</span><kbd>W</kbd></li><li><span>Rotate</span><kbd>R</kbd></li><li><span>Duplicate and continue a pattern</span><kbd>Ctrl+D</kbd></li></ul>
+  </div>
+  <figure class="shot bare">
+    <div class="screen"><video id="drawclip" muted loop playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video></div>
+   </figure>
+ </div>
+</div></section>
+
+<section class="stage" id="cabinet"><div class="wrap">
+ <div class="stage-head"><h2>Lay out the cabinet</h2>
+  <p>Place devices on the mounting plate with rails and ducts, check for clashes and size the enclosure. Route the wires through the ducts to get cut lengths.</p></div>
+  <figure class="shot cab3d" id="cab3d" data-src="assets/media/cabinet.glb" data-module="assets/js/cabinet-viewer.js">
+    <div class="cab3d-stage screen" tabindex="0" role="group" aria-label="Interactive 3D model of a populated control cabinet, exported from KoperCAD. Drag to turn it, scroll or pinch to zoom, right-drag to move, arrow keys also work.">
+     <img class="cab3d-poster" draggable="false" src="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" loading="lazy" alt="A populated control cabinet in 3D with DIN rails, drives, power supplies and terminals, captured from KoperCAD.">
+     <span class="cab3d-hint" aria-hidden="true">Drag to turn · scroll to zoom</span>
+    </div>
+    <figcaption><span class="cap">The cabinet exported from the program. Turn it yourself.</span><button type="button" class="pause" data-cab3d-reset hidden>Reset view</button></figcaption>
+   </figure>
+
+</div></section>
+
+<section class="stage" id="crane"><div class="wrap">
+ <div class="stage-head"><h2>Run the machine</h2>
+  <p>Contactors, drives and motors move a 3D crane while you hold the keys. The schematic and the machine run on the same model.</p></div>
+  <figure class="shot bare crane">
+   <div class="screen"><video id="craneclip" muted loop playsinline preload="metadata" poster="assets/media/crane-3axes-poster.webp" width="720" height="360" aria-label="Recorded from KoperCAD: the crane example in the 3D window while the keyboard holds the hoist, the bridge and the trolley at the same time."><source src="assets/media/crane-3axes.mp4" type="video/mp4"></video></div>
+   <figcaption><span class="cap">The crane example in live view: bridge, trolley and hoist driven together from the keyboard, thirty seconds at real speed. A model, not a measurement.</span></figcaption>
+  </figure>
+
 </div></section>
 
 <section class="part" id="join"><div class="wrap">
@@ -154,7 +160,7 @@ else if(!reduce){v.play().catch(function(){})}});})();
 (function(){var f=document.getElementById('cab3d');if(!f||!('IntersectionObserver' in window))return;
 f.addEventListener('dragstart',function(e){e.preventDefault()});
 var fail=function(why){var c=f.querySelector('canvas');if(c)c.remove();f.classList.remove('is-live');console.warn('cab3d: no WebGL view ('+why+'), using the turntable');
-import('/assets/js/cabinet-turntable.js?v=1').then(function(m){return m.mount(f)}).then(function(){f.querySelector('[data-cab3d-reset]').hidden=false;f.querySelector('.cab3d-hint').textContent=matchMedia('(pointer:coarse)').matches?'Drag to turn · pinch to zoom':'Drag to turn · scroll to zoom'}).catch(function(e){f.classList.add('is-static');console.error('cab3d',e)})};
+import('/assets/js/cabinet-turntable.js?v=2').then(function(m){return m.mount(f)}).then(function(){f.querySelector('[data-cab3d-reset]').hidden=false;f.querySelector('.cab3d-hint').textContent=matchMedia('(pointer:coarse)').matches?'Drag to turn · pinch to zoom':'Drag to turn · scroll to zoom'}).catch(function(e){f.classList.add('is-static');console.error('cab3d',e)})};
 var go=function(){var c=document.createElement('canvas'),ok=false;try{ok=!!(c.getContext('webgl2')||c.getContext('webgl')||c.getContext('experimental-webgl'))}catch(e){}if(!ok)return fail('WebGL is off');
 import('/'+f.dataset.module+'?v=2').then(function(m){return m.mount(f,f.dataset.src,{fallback:'assets/media/cabinet-plain.glb'})}).then(function(){f.querySelector('[data-cab3d-reset]').hidden=false;if(matchMedia('(pointer:coarse)').matches)f.querySelector('.cab3d-hint').textContent='Drag to turn · pinch to zoom'}).catch(function(e){fail(String(e&&e.message||e).slice(0,80))})};
 var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();go()}},{rootMargin:'300px'});o.observe(f)})();
