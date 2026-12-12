@@ -5,7 +5,7 @@
 @font-face{font-family:"Source Serif";src:url(assets/fonts/source-serif-4-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:"Plex Mono";src:url(assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 /* A drawing sheet in the program's own colours: graphite, the canvas dot grid, copper. */
-:root{--paper:#0e0e10;--paper2:#1b1b1e;--ink:#e3e1dc;--muted:#98968f;--rule:#3b3b41;--faint:#2d2d32;--copper:#c88a5e;--copper-hi:#dba27c;--on-copper:#14100d;--screen:#0e0e10;--dot:#45454b;--dot-major:#5b5b62;--lead:"Barlow Cond","Arial Narrow",sans-serif}
+:root{--paper:#0e0e10;--paper2:#1b1b1e;--ink:#e3e1dc;--muted:#98968f;--rule:#4a4a50;--faint:#37373c;--copper:#c88a5e;--copper-hi:#dba27c;--on-copper:#14100d;--screen:#0e0e10;--dot:#45454b;--dot-major:#5b5b62;--lead:"Barlow Cond","Arial Narrow",sans-serif}
 *{box-sizing:border-box}
 html{scroll-padding-top:1rem;background:var(--paper);color-scheme:dark}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.62 "Source Serif",Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased}
@@ -17,7 +17,7 @@ a:hover{color:var(--copper-hi)}
 .skip:focus{left:0}
 
 /* the sheet */
-.sheet-frame{max-width:88rem;margin:0 auto;border-left:1px solid var(--rule);border-right:1px solid var(--rule);min-height:100vh;background-color:var(--paper);background-image:radial-gradient(circle,var(--dot-major) 1.3px,transparent 1.6px),radial-gradient(circle,var(--dot) 1px,transparent 1.3px);background-size:120px 120px,24px 24px;background-position:0 0,0 0}
+.sheet-frame{max-width:88rem;margin:0 auto;border-left:1px solid var(--rule);border-right:1px solid var(--rule);min-height:100vh;background-color:var(--paper)}
 @media (max-width:92rem){.sheet-frame{border-left:0;border-right:0}}
 .wrap{max-width:80rem;margin:0 auto;padding:0 2rem}
 
