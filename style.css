@@ -5,7 +5,7 @@
 @font-face{font-family:"Source Serif";src:url(assets/fonts/source-serif-4-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:"Plex Mono";src:url(assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 /* A drawing sheet: paper, ink, one copper revision colour. The captures stay dark because the program is dark. */
-:root{--paper:#eceeea;--paper2:#e2e5df;--ink:#16181a;--muted:#4b5157;--rule:#16181a;--faint:#b4b9b2;--copper:#9a4a14;--screen:#0e0e10;--lead:"Barlow Cond","Arial Narrow",sans-serif}
+:root{--paper:#fdfdfc;--paper2:#efefed;--ink:#16181a;--muted:#4b5157;--rule:#16181a;--faint:#cfd0cd;--copper:#9a4a14;--screen:#0e0e10;--lead:"Barlow Cond","Arial Narrow",sans-serif}
 *{box-sizing:border-box}
 html{scroll-padding-top:1rem;background:var(--paper)}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.62 "Source Serif",Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased}
