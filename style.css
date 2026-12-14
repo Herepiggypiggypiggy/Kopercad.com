@@ -79,7 +79,7 @@ section.part>.wrap>h2{position:sticky;top:1rem;align-self:start}
 .pair+.pair,.body>.shot,.body>.pair{margin-top:3.5rem}
 .keys{margin:1.2rem 0 0;padding:0;list-style:none;max-width:24rem}
 .keys li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-bottom:1px solid var(--faint)}
-.keys kbd{font:400 .9rem/1.4 "Plex Mono",monospace;border:1px solid var(--rule);padding:0 .45rem;background:var(--paper2);white-space:nowrap}
+.keys kbd,.copy kbd{font:400 .9rem/1.4 "Plex Mono",monospace;border:1px solid var(--rule);padding:0 .45rem;background:var(--paper2);white-space:nowrap}
 .cab3d{max-width:none}
 .crane{max-width:54rem}
 
