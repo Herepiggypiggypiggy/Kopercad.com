@@ -64,34 +64,20 @@
 <section class="part" id="features"><div class="wrap">
  <h2>What it does</h2>
  <div class="body">
-  <p class="big">One project file holds the whole job, from the first symbol to the drilling template.</p>
-  <table class="list">
-   <tr><th>Heat and airflow</th><td>A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. Orbit the cabinet, measure, cut a section, open the door. Results are models and are labelled as estimates.</td></tr>
-   <tr><th>Simulation</th><td>Contactors, timers, lamps and motors behave, and you can inject faults. In the crane example, drives and motors move a 3D hoist.</td></tr>
-   <tr><th>Checks</th><td>Selected rules from IEC 60204-1, NFPA 79 and UL 508A, with wire sizing and protection. Not a certification.</td></tr>
-   <tr><th>Handover</th><td>Drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and a drilling template.</td></tr>
-   <tr><th>Lessons</th><td>Built into the program, and they check your work.</td></tr>
-  </table>
-
+  <p class="big">KoperCAD takes a control cabinet from the first symbol to the workshop floor. You draw the schematic once, and the cabinet, the checks and the printed pack all follow from it.</p>
  </div>
 </div></section>
 
-<section class="stage" id="draw"><div class="wrap">
- <div class="split">
-  <div class="copy">
-   <h2>Draw with the keyboard</h2>
-    <p>IEC 60617 symbols and IEC 81346 tags (<code>=plant +location -device</code>). Wire numbers, potentials, cross references and terminal strips follow the drawing.</p>
-    <ul class="keys"><li><span>Place a symbol</span><kbd>Q</kbd></li><li><span>Wire</span><kbd>W</kbd></li><li><span>Rotate</span><kbd>R</kbd></li><li><span>Duplicate and continue a pattern</span><kbd>Ctrl+D</kbd></li></ul>
-  </div>
-  <figure class="shot bare">
-    <div class="screen"><video id="drawclip" muted loop playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video></div>
-   </figure>
+<section class="part" id="heat"><div class="wrap">
+ <h2>Heat and airflow</h2>
+ <div class="body">
+  <p>Before anything is built, you can see where the heat goes. A heat simulation and a three-dimensional airflow solver show the hot spots, the fans and vents, and the streamlines through your cabinet. You can orbit it, cut a section or open the door, and the results are models that say so on screen.</p>
  </div>
 </div></section>
 
 <section class="stage" id="cabinet"><div class="wrap">
- <div class="stage-head"><h2>Lay out the cabinet</h2>
-  <p>Place devices on the mounting plate with rails and ducts, check for clashes and size the enclosure. Route the wires through the ducts to get cut lengths.</p></div>
+ <div class="stage-head"><h2>Cabinet layout</h2>
+  <p>The cabinet grows out of your schematic. Devices settle onto the mounting plate along rails and ducts, clashes are flagged and the enclosure is sized to suit. The wires then run through the ducts, which gives you true cut lengths, and the workshop pack follows: parts list, wire list, labels and a drilling template.</p></div>
   <figure class="shot cab3d" id="cab3d" data-src="assets/media/cabinet.glb" data-module="assets/js/cabinet-viewer.js">
     <div class="cab3d-stage screen" tabindex="0" role="group" aria-label="Interactive 3D model of a populated control cabinet, exported from KoperCAD. Drag to turn it, scroll or pinch to zoom, right-drag to move, arrow keys also work.">
      <img class="cab3d-poster" draggable="false" src="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" loading="lazy" alt="A populated control cabinet in 3D with DIN rails, drives, power supplies and terminals, captured from KoperCAD.">
@@ -102,14 +88,40 @@
 
 </div></section>
 
+<section class="stage" id="draw"><div class="wrap">
+ <div class="split">
+  <div class="copy">
+   <h2>Draw with the keyboard</h2>
+    <p>Tap <kbd>Q</kbd>, type a few letters of what you need, such as breaker or relay coil, and click to place it. The tag is filled in for you, following IEC 81346. Press <kbd>W</kbd> on a pin and click another to wire them; where two facing pins can be joined, KoperCAD proposes the wire and <kbd>Enter</kbd> accepts it. <kbd>R</kbd> turns the symbol and <kbd>Ctrl</kbd>+<kbd>D</kbd> duplicates it and carries the pattern on with the next free tags.</p>
+    <p>Wire numbers, potentials, cross references and terminal strips follow the drawing, and <kbd>Ctrl</kbd>+<kbd>K</kbd> searches every command.</p>
+  </div>
+  <figure class="shot bare">
+    <div class="screen"><video id="drawclip" muted loop playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video></div>
+   </figure>
+ </div>
+</div></section>
+
+<section class="part" id="checks"><div class="wrap">
+ <h2>Engineering checks</h2>
+ <div class="body">
+  <p>While you draw, KoperCAD checks wire sizing, short-circuit current, voltage drop and the performance level of your safety functions, using selected rules from IEC 60204-1, NFPA 79 and UL 508A. It is a calculation aid and not a certification.</p>
+ </div>
+</div></section>
+
 <section class="stage" id="crane"><div class="wrap">
- <div class="stage-head"><h2>Run the machine</h2>
-  <p>Contactors, drives and motors move a 3D crane while you hold the keys. The schematic and the machine run on the same model.</p></div>
+ <div class="stage-head"><h2>Run the schematic</h2>
+  <p>Press <kbd>Shift</kbd>+<kbd>L</kbd> and your drawing comes alive. Hold a start button and the contactor pulls in, the seal-in contact holds and the lamp lights, so you can see why a circuit misbehaves before anything is wired. Faults can be injected to watch how it responds. Machines go further through optional add-ons: the crane kit, for example, adds a 3D hoist driven by the same schematic, as in the clip below.</p></div>
   <figure class="shot bare crane">
    <div class="screen"><video id="craneclip" muted loop playsinline preload="metadata" poster="assets/media/crane-3axes-poster.webp" width="720" height="360" aria-label="Recorded from KoperCAD: the crane example in the 3D window while the keyboard holds the hoist, the bridge and the trolley at the same time."><source src="assets/media/crane-3axes.mp4" type="video/mp4"></video></div>
-   <figcaption><span class="cap">The crane example in live view: bridge, trolley and hoist driven together from the keyboard, thirty seconds at real speed. A model, not a measurement.</span></figcaption>
   </figure>
 
+</div></section>
+
+<section class="part" id="learn"><div class="wrap">
+ <h2>Learn as you go</h2>
+ <div class="body">
+  <p>Lessons are built into the program and check your work as you follow them, so your first project can also be your first lesson.</p>
+ </div>
 </div></section>
 
 <section class="part" id="join"><div class="wrap">
