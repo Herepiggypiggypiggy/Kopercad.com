@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Install KoperCAD on Windows without administrator rights | KoperCAD</title>
-<meta name="description" content="Install KoperCAD on Windows as a standard user: download the setup or portable zip, check the SHA256 sum, run it. Everything goes under your user profile.">
+<meta name="description" content="Install KoperCAD on Windows without administrator rights: download the installer or portable zip, get past the one-time SmartScreen warning, and everything stays in your own user folders.">
 <link rel="canonical" href="https://kopercad.com/install/">
 <meta name="theme-color" content="#0e0e10">
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
@@ -13,13 +13,13 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="KoperCAD">
 <meta property="og:title" content="Install KoperCAD on Windows without administrator rights | KoperCAD">
-<meta property="og:description" content="Install KoperCAD on Windows as a standard user: download the setup or portable zip, check the SHA256 sum, run it. Everything goes under your user profile.">
+<meta property="og:description" content="Install KoperCAD on Windows without administrator rights: download the installer or portable zip, get past the one-time SmartScreen warning, and everything stays in your own user folders.">
 <meta property="og:url" content="https://kopercad.com/install/">
 <meta property="og:image" content="https://kopercad.com/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does KoperCAD need administrator rights?", "acceptedAnswer": {"@type": "Answer", "text": "No. It installs per user and writes only under your user profile and the current user's registry."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does KoperCAD need administrator rights?", "acceptedAnswer": {"@type": "Answer", "text": "No. It installs for your own Windows user only and writes only to your own user folders and your own part of the registry."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -33,10 +33,14 @@
 <main id="main">
 <section class="hero plain"><div class="wrap">
  <h1>Install KoperCAD without administrator rights</h1>
- <p class="lede">KoperCAD installs for the current user only. A standard Windows account is enough.</p>
+ <p class="lede">KoperCAD installs for you alone, inside your own user folders, so any ordinary Windows user can install it without asking IT for administrator rights.</p>
 </div></section>
 <section class="page"><div class="wrap prose">
-<h2>Steps</h2><ol class="steps"><li><h3>Download</h3><p>Get <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a>.</p></li><li><h3>Check the file</h3><p>Compare its SHA-256 sum with <code>SHA256SUMS</code> on the same page.</p></li><li><h3>Run the installer</h3><p>The files are not code-signed yet, so Windows SmartScreen asks once: choose More info, then Run anyway.</p></li><li><h3>Open an example</h3><p>On the start screen choose Open example and pick the motor starter. Press Ctrl+K to search every command.</p></li></ol><h2>Where things go</h2><p>Only your user profile: <code>%LOCALAPPDATA%</code>, <code>%APPDATA%</code>, Documents and the current user's registry. Nothing is written to Program Files, the machine-wide registry or services, and no account or cloud service is needed.</p><h2>State of the release</h2><p>KoperCAD 0.1.0 is a pre-release. It has not yet been proven in daily professional use on Windows. If something fails, <a href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">report it</a> with your Windows version, graphics card and screen scaling.</p>
+<h2>Steps</h2><ol class="steps"><li><h3>Download</h3><p>Open the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a> on GitHub and download the installer, <code>KoperCAD-0.1.0-setup.exe</code>. If you would rather not install anything, download the portable zip instead, unpack it anywhere and start the program from there.</p></li><li><h3>Check the download (optional)</h3><p>To make sure the file arrived intact, compare its SHA-256 checksum with the one listed in the <code>SHA256SUMS</code> file on the same page.</p></li><li><h3>Get past the SmartScreen warning</h3><p>The program is not yet signed with a publisher certificate, so the first time you run the installer Windows SmartScreen shows a warning. Choose More info, then Run anyway. You only need to do this once.</p></li><li><h3>Finish the installer</h3><p>Follow the installer to the end. KoperCAD then appears in your Start menu.</p></li></ol>
+<h2>Where it installs</h2><p>The installer writes only to places that belong to your own Windows user. The program goes into your local application data folder (<code>%LOCALAPPDATA%\Programs\KoperCAD</code>), its settings stay in your application data folders, and your projects are saved in Documents. If you tick the option to open project files with KoperCAD, that link is stored in your own part of the Windows registry.</p><p>It never writes to Program Files, to registry settings that apply to the whole computer, or install services that run in the background. That is why no administrator rights are needed, and why other users of the same computer are not affected.</p>
+<h2>Offline, with nothing to sign up for</h2><p>KoperCAD works completely offline. It does not ask you to create an account or sign in, and your projects are ordinary files on your own disk.</p>
+<h2>A pre-release</h2><p>KoperCAD 0.1.0 is a pre-release and has not yet been used for everyday work in a company. If something goes wrong, please <a href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">report it</a> and mention your Windows version, graphics card and display scaling.</p>
+<p>New to KoperCAD? <a href="/#learn">Start with an example project and a lesson</a>.</p>
 </div></section>
 </main>
 <footer class="block"><div class="wrap"><div class="titleblock">
