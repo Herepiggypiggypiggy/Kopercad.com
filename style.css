@@ -193,8 +193,8 @@ section.stage{padding:3.25rem 0;border-bottom:1px solid var(--rule)}
 @media (max-width:56rem){.body.media{grid-template-columns:1fr}.body.media .shot{max-width:24rem}}
 
 .addon{margin:1.5rem 0;padding-top:1.25rem;border-top:1px solid var(--rule)}
-.addon .shot{margin-top:1rem;max-width:34rem}
+.addon .shot{margin-top:1rem;max-width:42rem}
 
-.body.media.wide{grid-template-columns:1fr}.body.media.wide .shot{max-width:54rem;justify-self:start;margin-top:.5rem}
+.body.media.wide{grid-template-columns:1fr}.body.media.wide .shot{max-width:42rem;justify-self:start;margin-top:.5rem}
 
-.learnshot{margin-top:1.75rem;max-width:54rem}
+.learnshot{margin-top:1.75rem;max-width:42rem}
