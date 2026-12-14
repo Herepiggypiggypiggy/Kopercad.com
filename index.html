@@ -154,7 +154,12 @@
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 [document.getElementById('heroclip'),document.getElementById('craneclip'),document.getElementById('drawclip')].forEach(function(v){if(!v)return;
 if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)v.play().catch(function(){});else v.pause()})},{threshold:.3}).observe(v)}
-else if(!reduce){v.play().catch(function(){})}});})();
+else if(!reduce){v.play().catch(function(){})}
+if(!reduce){var inView=true;if('IntersectionObserver' in window){new IntersectionObserver(function(e){inView=e[0].isIntersecting},{threshold:.3}).observe(v)}
+var kick=function(){if(inView&&!document.hidden&&v.paused&&!v.ended)v.play().catch(function(){})};
+v.addEventListener('pause',function(){setTimeout(kick,250)});v.addEventListener('ended',function(){v.currentTime=0;v.play().catch(function(){})});
+v.addEventListener('stalled',function(){v.load();setTimeout(kick,500)});
+document.addEventListener('visibilitychange',kick);window.addEventListener('focus',kick);setInterval(kick,2000)}});})();
 </script>
 <script>
 (function(){var f=document.getElementById('cab3d');if(!f||!('IntersectionObserver' in window))return;
