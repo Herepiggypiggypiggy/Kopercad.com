@@ -198,3 +198,11 @@ section.stage{padding:3.25rem 0;border-bottom:1px solid var(--rule)}
 .body.media.wide{grid-template-columns:1fr}.body.media.wide .shot{max-width:42rem;justify-self:start;margin-top:.5rem}
 
 .learnshot{margin-top:1.75rem;max-width:42rem}
+
+/* one column width for every section after the hero: text and media share the same left and right edge */
+section.part .body{max-width:48rem}
+section.part .body p,section.part .body .big,section.part .body .text p,section.part .body table.list td{max-width:none}
+.body.media,.body.media.wide{display:block}
+.body.media .shot,.body.media.wide .shot,.addon .shot,.learnshot,.body>.shot.cab3d,.body>.shot{width:100%;max-width:none;justify-self:auto;margin-left:0;margin-right:0}
+.body.media .shot,.body.media.wide .shot,.learnshot{margin-top:1.75rem}
+.liveclip{max-width:28rem !important}
