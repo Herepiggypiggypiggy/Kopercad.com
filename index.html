@@ -47,17 +47,17 @@
   </div>
  </div>
  <figure class="shot bare">
-  <div class="screen"><video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/heat-airflow-poster.webp" width="1360" height="1592" aria-label="Recorded from KoperCAD: a heat and airflow simulation of a populated control cabinet. Streamlines run from the filter fan at the bottom to the grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow.mp4" type="video/mp4"></video></div>
+  <div class="screen"><video id="heroclip" muted loop playsinline preload="auto" poster="assets/media/heat-airflow-2-poster.webp" width="1360" height="1592" aria-label="Recorded from KoperCAD: a heat and airflow simulation of a populated control cabinet. Streamlines run from the filter fan at the bottom to the grille at the top right, over a heat cloud with the hot devices glowing."><source src="assets/media/heat-airflow-2.mp4" type="video/mp4"></video></div>
  </figure>
 </div></section>
 
 <section class="part" id="install"><div class="wrap">
  <h2>Install</h2>
  <div class="body">
-  <p class="big">Get <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the Releases page and check it against <code>SHA256SUMS</code>.</p>
+  <p class="big">Download <code>KoperCAD-0.1.0-setup.exe</code>, or the portable zip, from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a>. Check it against <code>SHA256SUMS</code> if you like.</p>
   <p>The files are not code-signed yet, so Windows SmartScreen asks once. Choose More info, then Run anyway.</p>
   <p>Everything is written under your user profile. Nothing touches Program Files, the machine-wide registry or services, so a standard account is enough. There is no account to create and no cloud service.</p>
-  <p>On the start screen choose Open example and pick the motor starter. Ctrl+K searches every command. <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases on GitHub</a>.</p>
+  <p>When it opens, choose Open example on the start screen and pick the motor starter. Ctrl+K searches every command.</p>
  </div>
 </div></section>
 
@@ -154,7 +154,12 @@
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 [document.getElementById('heroclip'),document.getElementById('craneclip'),document.getElementById('drawclip')].forEach(function(v){if(!v)return;
 if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)v.play().catch(function(){});else v.pause()})},{threshold:.3}).observe(v)}
-else if(!reduce){v.play().catch(function(){})}});})();
+else if(!reduce){v.play().catch(function(){})}
+if(!reduce){var inView=true;if('IntersectionObserver' in window){new IntersectionObserver(function(e){inView=e[0].isIntersecting},{threshold:.3}).observe(v)}
+var kick=function(){if(inView&&!document.hidden&&v.paused&&!v.ended)v.play().catch(function(){})};
+v.addEventListener('pause',function(){setTimeout(kick,250)});v.addEventListener('ended',function(){v.currentTime=0;v.play().catch(function(){})});
+v.addEventListener('stalled',function(){v.load();setTimeout(kick,500)});
+document.addEventListener('visibilitychange',kick);window.addEventListener('focus',kick);setInterval(kick,2000)}});})();
 </script>
 <script>
 (function(){var f=document.getElementById('cab3d');if(!f||!('IntersectionObserver' in window))return;
