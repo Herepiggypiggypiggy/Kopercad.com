@@ -183,3 +183,11 @@ section.stage{padding:3.25rem 0;border-bottom:1px solid var(--rule)}
 .cab3d-stage{aspect-ratio:1200/720}
 @media (max-width:56rem){.stage-head,.stage .split{grid-template-columns:1fr;gap:1.25rem}.cab3d-stage{aspect-ratio:4/5}}
 .hero .shot video{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(0deg,transparent,#000 4%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(0deg,transparent,#000 4%,#000 96%,transparent);mask-composite:intersect}
+
+/* one section system: margin title, body text, media inside the body */
+.body.media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,20rem);gap:2.5rem;align-items:start}
+.body.media .text p{max-width:34rem}
+.body.media .shot{width:100%;max-width:20rem;justify-self:center}
+.body>.shot.cab3d{margin-top:1.75rem}
+.body kbd{font:400 .9rem/1.4 "Plex Mono",monospace;border:1px solid var(--rule);padding:0 .45rem;background:var(--paper2);white-space:nowrap}
+@media (max-width:56rem){.body.media{grid-template-columns:1fr}.body.media .shot{max-width:24rem}}
