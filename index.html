@@ -40,7 +40,7 @@
 <section class="hero"><div class="wrap">
  <div class="hero-text">
   <h1><span>Open source</span> <span>electrical CAD</span></h1>
-  <p class="lede">KoperCAD is a free program for designing the electrical control cabinets that run machines. It takes you from the circuit drawing to a cabinet you can see in 3D, check for heat and hand to the workshop, all on your own computer.</p>
+  <p class="lede">KoperCAD is a free program for designing the electrical control cabinets that run machines. From your circuit drawing, it builds the cabinet in 3D, shows where the heat collects and prepares the papers for the workshop.</p>
   <div class="cta">
    <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Download for Windows</a>
    <a class="textlink" href="https://github.com/Herepiggypiggypiggy/kopercad">Source on GitHub</a>
@@ -55,21 +55,21 @@
  <h2>What it does</h2>
  <div class="body">
   <p class="big">A KoperCAD project follows a control cabinet from the first idea to the workshop floor.</p>
-  <p>You start by drawing the circuit. From that drawing, KoperCAD lays the devices out in the cabinet, shows where the heat builds up, checks your choices against the rules for electrical equipment on machines, and lets you switch the circuit on to watch it work. When the design is finished, it prints everything the workshop needs to build it. Every step works from the same drawing, so a change you make in one place shows up in all the others.</p>
+  <p>You start by drawing the circuit. From that drawing, KoperCAD lays the devices out in the cabinet and shows where the heat builds up. It checks your choices against the rules for electrical equipment on machines. It can also switch the circuit on, so you can watch it work. When the design is finished, it prints everything the workshop needs to build it. Every step works from the same drawing, so a change you make in one place shows up in all the others.</p>
  </div>
 </div></section>
 
 <section class="part" id="heat"><div class="wrap">
  <h2>Heat and airflow</h2>
  <div class="body">
-  <p>A closed cabinet full of drives and power supplies gets warm, and a device that runs too hot fails early. KoperCAD shows you where the heat collects before anything is built. It works out how warm each part of the cabinet becomes and how the air moves through it, from the fan at the bottom to the vent at the top, and draws both in 3D, as in the recording at the top of this page.</p>
-  <p>You can turn the cabinet around, cut through it to look inside, or open the door to see what changes. The results come from a physical model and are labelled as estimates in the program, so use them to compare layouts and catch problems early rather than to certify a design.</p>
+  <p>A closed cabinet full of drives and power supplies gets warm, and a device that runs too hot fails early. KoperCAD shows you where the heat collects before anything is built. It works out how warm each part of the cabinet becomes and how the air moves through it, from the fan at the bottom to the vent at the top. Both are drawn in 3D, as in the recording at the top of this page.</p>
+  <p>You can turn the cabinet around, cut through it to look inside, or open the door to see what changes. The results come from a physical model and are labelled as estimates in the program. They are meant for comparing layouts and catching problems early, not for certifying a design.</p>
  </div>
 </div></section>
 
 <section class="stage" id="cabinet"><div class="wrap">
  <div class="stage-head"><h2>Cabinet layout</h2>
-  <p>Once the circuit is drawn, KoperCAD places its devices on the mounting plate for you, in tidy rows along DIN rails with wire ducts in between. You can move anything by hand, and the program tells you when parts overlap or no longer fit, then sizes the enclosure around them. Finally it routes every wire through the ducts, so each one has a real length you can cut to before wiring starts. The model below was exported from KoperCAD; drag it to look around.</p></div>
+  <p>Once the circuit is drawn, KoperCAD places its devices on the mounting plate for you, in tidy rows along DIN rails with wire ducts in between. You can move anything by hand, and the program tells you when parts overlap or no longer fit, then sizes the enclosure around them. Finally it routes every wire through the ducts, so each one has a real length you can cut to before wiring starts. The model below was exported from KoperCAD and can be turned with the mouse.</p></div>
   <figure class="shot cab3d" id="cab3d" data-src="assets/media/cabinet.glb" data-module="assets/js/cabinet-viewer.js">
     <div class="cab3d-stage screen" tabindex="0" role="group" aria-label="Interactive 3D model of a populated control cabinet, exported from KoperCAD. Drag to turn it, scroll or pinch to zoom, right-drag to move, arrow keys also work.">
      <img class="cab3d-poster" draggable="false" src="assets/media/cabinet-3d-poster.webp" width="1400" height="1300" loading="lazy" alt="A populated control cabinet in 3D with DIN rails, drives, power supplies and terminals, captured from KoperCAD.">
@@ -82,10 +82,10 @@
 <section class="stage" id="draw"><div class="wrap">
  <div class="split">
   <div class="copy">
-   <h2>Draw with the keyboard</h2>
-    <p>Most of the drawing is done from the keyboard. Press <kbd>Q</kbd>, type a few letters of what you need, such as <i>breaker</i> or <i>relay coil</i>, and click where it should go. KoperCAD gives the device its name, such as -Q1 or -K2, following the IEC 81346 standard.</p>
-    <p>To connect two devices, point at a connection point, press <kbd>W</kbd> and click the point it should go to. Where two connection points face each other, KoperCAD suggests the wire and <kbd>Enter</kbd> accepts it. <kbd>R</kbd> turns a symbol, and <kbd>Ctrl</kbd>+<kbd>D</kbd> copies it and gives the copy the next free name.</p>
-    <p>Wire numbers, cross references between pages and terminal strips keep up with the drawing as you work. If you cannot remember where a command lives, press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type what you want to do.</p>
+   <h2>Drawing with the keyboard</h2>
+    <p>KoperCAD is built so that most of the drawing can be done from the keyboard. Pressing <kbd>Q</kbd> opens a search for symbols, where a few letters such as <i>breaker</i> or <i>relay coil</i> are enough to find the right one. A click then places it on the page. Each device is then named automatically, for example -Q1 or -K2, following the IEC 81346 standard.</p>
+    <p>Wiring works the same way. <kbd>W</kbd> draws a wire from one connection point to the next. Where two connection points already face each other, KoperCAD offers the wire by itself, and <kbd>Enter</kbd> accepts it. <kbd>R</kbd> turns a symbol, and <kbd>Ctrl</kbd>+<kbd>D</kbd> makes a copy that receives the next free name.</p>
+    <p>Wire numbers, cross references between pages and terminal strips keep up with the drawing as it grows. Every command in the program can also be found by name through <kbd>Ctrl</kbd>+<kbd>K</kbd>, so nothing depends on remembering which menu it lives in.</p>
   </div>
   <figure class="shot bare">
     <div class="screen"><video id="drawclip" muted loop playsinline preload="auto" poster="assets/media/drawing-keyboard-poster.webp" width="700" height="900" aria-label="Recorded from KoperCAD: a breaker, a push button and a relay coil placed one after the other by keyboard, with the wires drawn between them."><source src="assets/media/drawing-keyboard.mp4" type="video/mp4"></video></div>
@@ -96,17 +96,17 @@
 <section class="part" id="checks"><div class="wrap">
  <h2>Engineering checks</h2>
  <div class="body">
-  <p>While you draw, KoperCAD keeps an eye on the engineering. It checks that each wire is thick enough for its current and its fuse, works out the current that would flow in a short circuit and whether the protection can switch it off in time, checks the voltage drop along long cables, and estimates how reliable your safety functions are.</p>
-  <p>The rules come from IEC 60204-1, the standard for electrical equipment on machines, with selected rules from its North American counterparts NFPA 79 and UL 508A. Each problem points to the place in the drawing where it occurs. Treat the checks as a careful second pair of eyes: they help you get the design right, but they are not a certification.</p>
+  <p>While you draw, KoperCAD keeps an eye on the engineering. It checks that each wire is thick enough for its current and its fuse. It works out the current that would flow in a short circuit, and whether the protection can switch it off in time. It also checks the voltage drop along long cables and estimates how reliable your safety functions are.</p>
+  <p>The rules come from IEC 60204-1, the standard for electrical equipment on machines, with selected rules from its North American counterparts NFPA 79 and UL 508A. Each problem points to the place in the drawing where it occurs. The checks work as a careful second pair of eyes that helps you get the design right, but they are not a certification.</p>
  </div>
 </div></section>
 
 <section class="stage" id="live"><div class="wrap">
  <div class="split">
-  <div class="copy"><h2>Run the circuit</h2>
-   <p>Press <kbd>Shift</kbd>+<kbd>L</kbd> and your drawing comes alive. Hold the start button and the contactor pulls in, its own contact keeps it on, and the lamp lights up, while the wires that carry current light up in copper. Press stop and everything drops out again.</p>
-   <p>This lets you find out why a circuit misbehaves before a single wire is connected. You can also add a fault, such as a short to earth or a contact that will not open, and watch how the circuit and its protection respond.</p>
-   <p>Add-ons can take this further. The Controllers add-on gives you a virtual operator remote to drive the circuit with, and the Crane kit add-on, which is on its way, connects the circuit to a crane that moves in 3D.</p></div>
+  <div class="copy"><h2>Running the circuit</h2>
+   <p>KoperCAD can switch a circuit drawing on and let it run, so you can see it behave before anything is built. The live view is switched on with <kbd>Shift</kbd>+<kbd>L</kbd>. Pressing the start button in the drawing then makes the contactor pull in and hold itself on, and the lamp lights up. The wires that carry current glow in copper. Pressing stop makes everything drop out again, just as it would in the real cabinet.</p>
+   <p>This makes it possible to find out why a circuit misbehaves before a single wire is connected. Faults can be added too, such as a short to earth or a contact that will not open, to see how the circuit and its protection respond.</p>
+   <p>Add-ons can take this further. The Controllers add-on gives you a virtual operator remote to drive the circuit with. The Crane kit add-on, which is on its way, connects the circuit to a crane that moves in 3D.</p></div>
   <figure class="shot bare liveclip">
    <div class="screen"><video id="liveclip" muted loop playsinline preload="metadata" poster="assets/media/live-schematic-poster.webp" width="526" height="672" aria-label="Recorded from KoperCAD: the motor starter control circuit running live. Holding start pulls in the contactor and lights the current path, and stop drops it out."><source src="assets/media/live-schematic.mp4" type="video/mp4"></video></div>
   </figure>
@@ -116,32 +116,33 @@
 <section class="part" id="handover"><div class="wrap">
  <h2>Papers for the workshop</h2>
  <div class="body">
-  <p>When the design is finished, KoperCAD produces what the workshop needs to build and wire the cabinet: the drawing set, a parts list, a wire list, plans for the terminal strips and cables, labels for wires and devices, a cut list with the length of every wire, and a full-size drilling template for the mounting plate. They are PDF files, with the lists also in an Excel workbook, and because they all come from the same project they always agree with the drawing.</p>
+  <p>When the design is finished, KoperCAD produces what the workshop needs to build and wire the cabinet. That starts with the drawing set, a parts list and a wire list. Next come plans for the terminal strips and cables, and labels for wires and devices. There is also a cut list with the length of every wire, and a full-size drilling template for the mounting plate.</p>
+  <p>Everything is produced as PDF files, and the lists are also available as an Excel workbook. Because they all come from the same project, they always agree with the drawing.</p>
  </div>
 </div></section>
 
 <section class="part" id="addons"><div class="wrap">
  <h2>Add-ons</h2>
  <div class="body">
-  <p>Add-ons are optional packages for a particular kind of work. You install them from inside the program, under File, Add-ons, and like the program itself they need no administrator rights. Each one lists what it needs before you install it, and it runs apart from the rest of the program.</p>
-  <p>The first add-on is <b>Controllers</b>, a virtual operator remote with levers, an emergency stop and a start button for driving a circuit while it runs. The <b>Crane kit</b> is on its way: it adds crane example projects, a step-by-step tool that sizes a crane's motors and drives, lessons about cranes, and a set of crane safety functions.</p>
+  <p>Add-ons are optional packages for a particular kind of work. They are installed from inside the program, under File, Add-ons, and like the program itself they need no administrator rights. Each one lists what it needs before you install it, and it runs apart from the rest of the program.</p>
+  <p>The first add-on is <b>Controllers</b>, a virtual operator remote with levers, an emergency stop and a start button for driving a circuit while it runs. The <b>Crane kit</b> is on its way. It adds crane example projects and a step-by-step tool that sizes a crane's motors and drives. It also brings lessons about cranes and a set of crane safety functions.</p>
  </div>
 </div></section>
 
 <section class="part" id="learn"><div class="wrap">
  <h2>Learn as you go</h2>
  <div class="body">
-  <p>The easiest way to start is with a finished project. On the start screen, choose Open example and pick the motor starter: a small, complete design you can look around in, switch on and change.</p>
-  <p>When you want guidance, open Learn. Its lessons take you through real tasks in the program and check your work at each step, so your first project can also be your first lesson.</p>
+  <p>The easiest way to get to know KoperCAD is through a finished project. The start screen offers example projects, such as a small motor starter, that are complete designs you can look around in, switch on and change.</p>
+  <p>For more guidance there is Learn, a set of lessons built into the program. They take you through real tasks and check your work at each step, so your first project can also be your first lesson.</p>
  </div>
 </div></section>
 
 <section class="part" id="install"><div class="wrap">
  <h2>Install</h2>
  <div class="body">
-  <p class="big">KoperCAD runs on Windows. Download the installer, <code>KoperCAD-0.1.0-setup.exe</code>, from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a> on GitHub.</p>
-  <p>If you would rather not install anything, take the portable zip from the same page, unpack it anywhere and start it from there. To make sure a download arrived intact, compare its checksum with the one in the <code>SHA256SUMS</code> file next to it.</p>
-  <p>The program is not yet signed with a publisher certificate, so the first time you run it Windows SmartScreen shows a warning. Choose More info, then Run anyway.</p>
+  <p class="big">KoperCAD runs on Windows. The installer, <code>KoperCAD-0.1.0-setup.exe</code>, is available from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a> on GitHub.</p>
+  <p>The same page also has a portable zip for anyone who would rather not install anything; it can be unpacked anywhere and started from there. A <code>SHA256SUMS</code> file next to the downloads makes it possible to confirm that a file arrived intact.</p>
+  <p>The program is not yet signed with a publisher certificate, so the first time it runs, Windows SmartScreen shows a warning. Selecting More info and then Run anyway lets it start, and the warning does not come back.</p>
   <p>You do not need administrator rights. The installer writes only to your own user folders, where your documents and settings already live, and leaves Program Files and the rest of the computer alone.</p>
   <p>KoperCAD also works completely offline. There is nothing to sign up for, and your projects stay as files on your own disk.</p>
  </div>
@@ -154,21 +155,13 @@
   <div class="two">
    <div>
     <h3>Testing</h3>
-    <ul>
-     <li>Open an example and follow a lesson from start to finish.</li>
-     <li>Draw a small real job and note where the program gets in your way.</li>
-     <li>When something goes wrong, tell us which Windows version, graphics card and display scaling you use, because problems often depend on them.</li>
-    </ul>
-    <a class="btn primary" href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">Report a problem</a>
+    <p>The most useful help comes from people who work through an example and a lesson. Drawing a small real job and noting where the program gets in the way helps just as much. A report is most helpful when it mentions the Windows version, graphics card and display scaling, because problems often depend on them.</p>
+    <a class="go" href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">Report a problem</a>
    </div>
    <div>
     <h3>Code</h3>
-    <ul>
-     <li>KoperCAD is written in Rust. Build it with <code>cargo build</code>, and format, lint and test your change before you open a pull request.</li>
-     <li>Keep each pull request to one area, so it can be reviewed quickly.</li>
-     <li>To add something without touching the program itself, write an add-on: a <code>.kcaddon</code> package.</li>
-    </ul>
-    <a class="btn" href="https://github.com/Herepiggypiggypiggy/kopercad">Read the source</a>
+    <p>KoperCAD is written in Rust and builds with <code>cargo build</code>. Pull requests are welcome when the change is formatted, linted and tested, and when each one stays within one area so it can be reviewed quickly. New functionality that does not need to touch the program itself can also be written as an add-on.</p>
+    <a class="go" href="https://github.com/Herepiggypiggypiggy/kopercad">Read the source</a>
    </div>
   </div>
   <p class="contact">Would you like a feature built for the way you work, or do you just want to say hello? Write to <a href="mailto:tadjiro@velzel.com">tadjiro@velzel.com</a>.</p>
