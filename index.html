@@ -130,7 +130,9 @@
   <p>Add-ons are optional packages for a particular kind of work. They are installed from inside the program, under File, Add-ons, and like the program itself they need no administrator rights. Each one lists what it needs before you install it, and it runs apart from the rest of the program.</p>
   <div class="addon" id="addon-controllers">
    <p><b>Controllers</b> is the first add-on that can be installed today. It adds a virtual operator remote with levers, an emergency stop and a start button, for driving a circuit while it runs.</p>
-   <!-- video slot: Controllers add-on clip (footage thread) -->
+   <figure class="shot bare ctlshot">
+    <div class="screen"><video id="ctlclip" muted loop playsinline preload="metadata" poster="assets/media/controllers-card-poster.webp" width="488" height="920" aria-label="Recorded from KoperCAD: the Controllers add-on's virtual operator remote driving a running circuit. The main switch is turned on, the hoist lever is held up slowly and then fast, and the signal count changes. Pressing the emergency stop drops everything out."><source src="assets/media/controllers-card.mp4" type="video/mp4"></video></div>
+   </figure>
   </div>
   <div class="addon" id="addon-crane">
    <p><b>Crane kit</b> (in development) connects the circuit to a crane that moves in 3D. It brings crane example projects and a step-by-step tool that sizes a crane's motors and drives. It also adds lessons about cranes and a set of crane safety functions.</p>
@@ -192,7 +194,7 @@
 </div>
 <script>
 (function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-[document.getElementById('heroclip'),document.getElementById('liveclip'),document.getElementById('drawclip')].forEach(function(v){if(!v)return;
+[document.getElementById('heroclip'),document.getElementById('liveclip'),document.getElementById('drawclip'),document.getElementById('ctlclip')].forEach(function(v){if(!v)return;
 if(!reduce&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)v.play().catch(function(){});else v.pause()})},{threshold:.3}).observe(v)}
 else if(!reduce){v.play().catch(function(){})}
 if(!reduce){var inView=true;if('IntersectionObserver' in window){new IntersectionObserver(function(e){inView=e[0].isIntersecting},{threshold:.3}).observe(v)}
