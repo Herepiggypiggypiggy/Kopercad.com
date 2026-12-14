@@ -196,3 +196,5 @@ section.stage{padding:3.25rem 0;border-bottom:1px solid var(--rule)}
 .addon .shot{margin-top:1rem;max-width:34rem}
 
 .body.media.wide{grid-template-columns:1fr}.body.media.wide .shot{max-width:54rem;justify-self:start;margin-top:.5rem}
+
+.learnshot{margin-top:1.75rem;max-width:54rem}
