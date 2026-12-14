@@ -1,6 +1,6 @@
 # KoperCAD
 
-> KoperCAD is open source electrical CAD software for control cabinets and machines. It starts from a schematic and carries the same project through to the cabinet: a heat and airflow model first, then cabinet layout with a 3D view and wire routing, engineering checks, and simulation. Cranes and other machines are one example among them. It works offline, installs without administrator rights, and is licensed MIT or Apache-2.0. It is a pre-release (0.1.0) made by KoperVonk, and it is not affiliated with EPLAN or Autodesk.
+> KoperCAD is open source electrical CAD software for control cabinets and machines. One project starts from the circuit drawing and carries through to the cabinet: heat and airflow in 3D, cabinet layout with wire routing, engineering checks, running the circuit live, and the papers for the workshop. Optional add-ons extend it (Controllers today; the Crane kit is on its way). It works offline, installs without administrator rights, and is licensed MIT or Apache-2.0. It is a pre-release (0.1.0) made by KoperVonk, and it is not affiliated with EPLAN or Autodesk.
 
 ## Pages
 - [Home](https://kopercad.com/): overview, downloads, real captures from the program
@@ -16,6 +16,6 @@
 
 ## Limits stated plainly
 - Pre-release software, not yet proven in daily professional use.
-- Does not read or write EPLAN or AutoCAD Electrical project files. Spreadsheet import, DXF export and DXF underlay exist.
+- Cannot open or save EPLAN or AutoCAD Electrical project files. Spreadsheet import, DXF export and DXF underlay exist.
 - No manufacturer part catalogues are bundled.
 - Standards checks cover a subset of rules and are not a certification. Heat and airflow are models.

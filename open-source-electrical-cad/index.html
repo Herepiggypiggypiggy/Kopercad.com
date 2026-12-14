@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an open source electrical CAD program for control cabinets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. KoperCAD is open source under MIT or Apache-2.0, written in Rust, and covers schematics, cabinet layout in 3D, wire routing, heat, simulation and workshop output."}}, {"@type": "Question", "name": "Is KoperCAD free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to use, including commercially, under the MIT or Apache-2.0 licence, as you prefer."}}, {"@type": "Question", "name": "Does it need administrator rights?", "acceptedAnswer": {"@type": "Answer", "text": "No. It installs and updates under your user profile, so a standard Windows account is enough."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A project is one SQLite file on your disk. There is no account and no cloud service."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an open source electrical CAD program for control cabinets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. KoperCAD is open source under the MIT or Apache-2.0 licence. It covers circuit drawing, cabinet layout in 3D, wire routing, heat and airflow, running the circuit, and the papers for the workshop."}}, {"@type": "Question", "name": "Is KoperCAD free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to use, including commercially, under the MIT or Apache-2.0 licence, as you prefer."}}, {"@type": "Question", "name": "Does it need administrator rights?", "acceptedAnswer": {"@type": "Answer", "text": "No. It installs and updates inside your own user folders, so you do not need administrator rights."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A project is one file on your own disk, and there is nothing to sign up for."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -33,25 +33,26 @@
 <main id="main">
 <section class="hero plain"><div class="wrap">
  <h1>Open source electrical CAD software</h1>
- <p class="lede">KoperCAD is open source electrical CAD for people who design control cabinets and machines. One local project carries the design from the first schematic to the drilling template.</p>
+ <p class="lede">KoperCAD is open source electrical CAD for people who design control cabinets and machines. One project on your own computer takes the design from the first circuit drawing to the drilling template for the workshop.</p>
  <div class="cta"><a class="btn primary" href="/#install">Install KoperCAD</a><a class="textlink" href="https://github.com/Herepiggypiggypiggy/kopercad">Source on GitHub</a></div>
 </div></section>
 <section class="page"><div class="wrap prose">
-<h2>Why open source</h2><p>The source is on GitHub under MIT or Apache-2.0, copyright KoperVonk. You can read it, build it, change it and use it commercially. Python is available as a scripting layer, and add-ons are <code>.kcaddon</code> packages that extend the program without touching its core.</p><p>Everything runs on your machine. A project is a single SQLite file, so it is easy to back up, diff and keep under your own control.</p><h2>What you get</h2>
+<h2>Why open source</h2><p>The full source code is on GitHub under the MIT or Apache-2.0 licence, whichever you prefer, with KoperVonk as the copyright holder. You may read it, build it yourself, change it and use it for paid work. To add something of your own without changing the program, you can write an add-on, a <code>.kcaddon</code> package, or a script in Python.</p><p>Nothing runs on someone else's server. Each project is a single file on your own disk, so it is easy to back up, compare and keep under your own control.</p><h2>What you get</h2>
 <ul class="plain">
-<li><b>Schematics</b> with IEC 60617 symbols and IEC 81346 tags (<code>=plant +location -device</code>), automatic wire numbers and potentials, cross references, terminal strips and cables.</li>
-<li><b>Cabinet layout</b> on the mounting plate with rails and ducts, a 3D view, wire routing through the ducts with cut lengths, and a heat and airflow model.</li>
-<li><b>Output</b> as a drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and drilling template.</li>
-<li><b>Simulation</b> of contactors, timers, lamps and motors, with fault scenarios.</li>
-<li><b>Checks</b> against selected IEC 60204-1, NFPA 79 and UL 508A rules.</li>
+<li><b>Heat and airflow.</b> See how warm each part of the cabinet becomes and how air moves through it, in 3D, before anything is built. The results are estimates from a physical model and are labelled that way.</li>
+<li><b>Cabinet layout.</b> The devices from your drawing are placed on the mounting plate along rails and wire ducts, clashes are pointed out, the enclosure is sized around them, and every wire is routed through the ducts so you know its length.</li>
+<li><b>Circuit drawing.</b> Standard IEC 60617 symbols, devices named for you following IEC 81346, and wire numbers, cross references, terminal strips and cables that keep up with the drawing.</li>
+<li><b>Engineering checks.</b> Wire sizes, short-circuit currents, voltage drop and the reliability of safety functions, using rules from IEC 60204-1 with selected rules from NFPA 79 and UL 508A.</li>
+<li><b>Running the circuit.</b> Switch the drawing on to watch contactors, timers, lamps and motors work, and add faults to see how the circuit responds.</li>
+<li><b>Papers for the workshop.</b> Drawing set, parts list, wire list, terminal and cable plans, labels, a cut list and a full-size drilling template.</li>
 </ul><h2>What it does not do yet</h2>
 <ul class="plain">
-<li>KoperCAD is a pre-release (0.1.0). It has not yet been proven in daily professional use on Windows.</li>
-<li>It does not read or write the project files of commercial CAD suites today. Spreadsheet import, DXF export and DXF as an underlay exist.</li>
-<li>No manufacturer part catalogues are bundled. You import the maker data you are allowed to use.</li>
-<li>Standards checks cover a subset of the rules and are not a certification. Heat and airflow are models, marked as such in the program.</li>
+<li>KoperCAD is a pre-release (0.1.0) and has not yet been used for everyday work in a company.</li>
+<li>It cannot open or save the project files of commercial electrical CAD programs. It can import spreadsheets, export DXF drawings and show a DXF drawing underneath your own as a reference.</li>
+<li>It comes without manufacturer part catalogues. You add the manufacturer data you are allowed to use.</li>
+<li>The engineering checks cover part of each standard and are not a certification, and the heat and airflow results are estimates.</li>
 </ul><h2>Try it</h2>
-<p>Download the installer or the portable zip from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a>. It installs for your own user account, so no administrator rights are needed, and the program works fully offline with no account.</p><h2>Questions</h2><h3>Is there an open source electrical CAD program for control cabinets?</h3><p>Yes. KoperCAD is open source under MIT or Apache-2.0, written in Rust, and covers schematics, cabinet layout in 3D, wire routing, heat, simulation and workshop output.</p><h3>Is KoperCAD free?</h3><p>Yes. It is free to use, including commercially, under the MIT or Apache-2.0 licence, as you prefer.</p><h3>Does it need administrator rights?</h3><p>No. It installs and updates under your user profile, so a standard Windows account is enough.</p><h3>Does it work offline?</h3><p>Yes. A project is one SQLite file on your disk. There is no account and no cloud service.</p>
+<p>Download the installer or the portable zip from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a>. You do not need administrator rights to install it, and it works completely offline with nothing to sign up for. The <a href="/install/">install page</a> walks you through it.</p><h2>Questions</h2><h3>Is there an open source electrical CAD program for control cabinets?</h3><p>Yes. KoperCAD is open source under the MIT or Apache-2.0 licence. It covers circuit drawing, cabinet layout in 3D, wire routing, heat and airflow, running the circuit, and the papers for the workshop.</p><h3>Is KoperCAD free?</h3><p>Yes. It is free to use, including commercially, under the MIT or Apache-2.0 licence, as you prefer.</p><h3>Does it need administrator rights?</h3><p>No. It installs and updates inside your own user folders, so you do not need administrator rights.</p><h3>Does it work offline?</h3><p>Yes. A project is one file on your own disk, and there is nothing to sign up for.</p>
 </div></section>
 </main>
 <footer class="block"><div class="wrap"><div class="titleblock">

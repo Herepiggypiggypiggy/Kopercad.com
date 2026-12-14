@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KoperCAD features: schematics, 3D cabinet, heat and airflow, simulation | KoperCAD</title>
-<meta name="description" content="What KoperCAD does: keyboard-driven schematics, cabinet layout in 3D, wire routing with cut lengths, heat simulation and airflow (CFD), live simulation, checks and workshop output.">
+<meta name="description" content="What KoperCAD does: heat and airflow in the cabinet, 3D cabinet layout with wire lengths, keyboard-driven circuit drawing, engineering checks, running the circuit live, workshop papers and lessons.">
 <link rel="canonical" href="https://kopercad.com/features/">
 <meta name="theme-color" content="#0e0e10">
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="KoperCAD">
 <meta property="og:title" content="KoperCAD features: schematics, 3D cabinet, heat and airflow, simulation | KoperCAD">
-<meta property="og:description" content="What KoperCAD does: keyboard-driven schematics, cabinet layout in 3D, wire routing with cut lengths, heat simulation and airflow (CFD), live simulation, checks and workshop output.">
+<meta property="og:description" content="What KoperCAD does: heat and airflow in the cabinet, 3D cabinet layout with wire lengths, keyboard-driven circuit drawing, engineering checks, running the circuit live, workshop papers and lessons.">
 <meta property="og:url" content="https://kopercad.com/features/">
 <meta property="og:image" content="https://kopercad.com/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,10 +32,18 @@
 <main id="main">
 <section class="hero plain"><div class="wrap">
  <h1>KoperCAD features</h1>
- <p class="lede">One local project carries the design from the first schematic to the workshop.</p>
+ <p class="lede">Everything KoperCAD does starts from the circuit drawing, and follows the cabinet all the way to the workshop.</p>
 </div></section>
 <section class="page"><div class="wrap prose">
-<h2>Draw</h2><p>Schematics with IEC 60617 symbols and IEC 81346 tags, drawn with the keyboard. Wire numbers, potentials, cross references, terminal strips, cables and parts lists stay in step with the drawing.</p><h2>Cabinet and 3D</h2><p>Lay out the mounting plate with rails, ducts, doors and walls, then look at it in 3D. Route the wires through the ducts and get cut lengths.</p><h2>Heat and airflow</h2><p>A heat simulation and a three-dimensional airflow solver (CFD) show hot spots, fans, vents and streamlines before anything is built. The results are models and are labelled as estimates.</p><h2>Simulate live</h2><p>Run the schematic: contactors, timers, lamps and motors behave, and you can try fault scenarios. The crane example couples drives and motors to a 3D hoist.</p><h2>Check</h2><p>Selected IEC 60204-1, NFPA 79 and UL 508A rules, with wire sizing and protection.</p><h2>Hand over</h2><p>Drawing set, parts list, wire list, terminal and cable plans, and a workshop pack with cut list, labels and drilling template.</p><h2>Learn</h2><p>Lessons inside the program that check your work.</p><p><a href="/#install">Install KoperCAD</a> or <a href="https://github.com/Herepiggypiggypiggy/kopercad">read the source</a>.</p>
+<h2>Heat and airflow</h2><p>KoperCAD works out how warm each part of a closed cabinet becomes and how the air moves through it, from fans and vents past the hot devices, and shows both in 3D. You can turn the cabinet, cut through it or open the door. The results come from a physical model and are labelled as estimates.</p>
+<h2>Cabinet layout in 3D</h2><p>The devices from your drawing are placed on the mounting plate along DIN rails and wire ducts. You can move them by hand; the program points out parts that overlap or do not fit and sizes the enclosure around them. Wires are routed through the ducts, which gives every wire a real length to cut to.</p>
+<h2>Drawing the circuit</h2><p>Circuits are drawn with standard IEC 60617 symbols, mostly from the keyboard. Devices are named for you following IEC 81346, and wire numbers, cross references between pages, terminal strips, cables and the parts list keep up with the drawing as you work.</p>
+<h2>Engineering checks</h2><p>As you draw, KoperCAD checks wire sizes, short-circuit currents and whether the protection switches them off in time, voltage drop along cables, and how reliable your safety functions are. The rules come from IEC 60204-1, with selected rules from NFPA 79 and UL 508A. The checks are an aid, not a certification.</p>
+<h2>Running the circuit</h2><p>Switch the drawing on and it behaves like the real thing: contactors pull in, timers count, lamps light and motors start. You can add faults, such as a short to earth or a contact that will not open, to see how the circuit and its protection respond.</p>
+<h2>Papers for the workshop</h2><p>The drawing set, parts list, wire list, terminal and cable plans, labels, a cut list with every wire length and a full-size drilling template, as PDF files with the lists also in an Excel workbook.</p>
+<h2>Learn</h2><p>Example projects to explore, and lessons inside the program that take you through real tasks and check your work at each step.</p>
+<h2>Add-ons</h2><p>Optional packages you install from inside the program, without administrator rights. <b>Controllers</b> adds a virtual operator remote for driving a running circuit. The <b>Crane kit</b>, on its way, adds crane example projects, a tool that sizes a crane's motors and drives, crane lessons and crane safety functions.</p>
+<p><a href="/#install">Install KoperCAD</a> or <a href="https://github.com/Herepiggypiggypiggy/kopercad">read the source</a>.</p>
 </div></section>
 </main>
 <footer class="block"><div class="wrap"><div class="titleblock">
