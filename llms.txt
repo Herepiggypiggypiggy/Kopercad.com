@@ -1,6 +1,6 @@
 # KoperCAD
 
-> KoperCAD is open source electrical CAD software for control cabinets and machines. One project starts from the circuit drawing and carries through to the cabinet: heat and airflow in 3D, cabinet layout with wire routing, engineering checks, running the circuit live, and the documentation for the workshop. Optional add-ons extend it (Controllers today; the Crane kit is on its way). It works offline, installs without administrator rights, and is licensed MIT or Apache-2.0. It is a pre-release (0.1.0) made by KoperVonk, and it is not affiliated with EPLAN or Autodesk.
+> KoperCAD is open source electrical CAD software for control cabinets and machines. One project starts from the circuit drawing and carries through to the cabinet: heat and airflow in 3D, cabinet layout with wire routing, engineering checks, running the circuit live, and the documentation for the workshop. Optional add-ons extend it (Controllers today; a Crane kit and a PLC kit are in development). It works offline, installs without administrator rights, and is licensed MIT or Apache-2.0. It is a pre-release (0.1.0) made by KoperVonk, and it is not affiliated with EPLAN or Autodesk.
 
 ## Pages
 - [Home](https://kopercad.com/): overview, downloads, real captures from the program

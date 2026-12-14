@@ -191,3 +191,6 @@ section.stage{padding:3.25rem 0;border-bottom:1px solid var(--rule)}
 .body>.shot.cab3d{margin-top:1.75rem}
 .body kbd{font:400 .9rem/1.4 "Plex Mono",monospace;border:1px solid var(--rule);padding:0 .45rem;background:var(--paper2);white-space:nowrap}
 @media (max-width:56rem){.body.media{grid-template-columns:1fr}.body.media .shot{max-width:24rem}}
+
+.addon{margin:1.5rem 0;padding-top:1.25rem;border-top:1px solid var(--rule)}
+.addon .shot{margin-top:1rem;max-width:34rem}

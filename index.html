@@ -98,7 +98,7 @@
  <h2>Engineering checks</h2>
  <div class="body">
   <p>While you draw, KoperCAD keeps an eye on the engineering. It checks that each wire is thick enough for its current and its fuse. It works out the current that would flow in a short circuit, and whether the protection can switch it off in time. It also checks the voltage drop along long cables and estimates how reliable your safety functions are.</p>
-  <p>The rules come from IEC 60204-1, the standard for electrical equipment on machines. Each problem points to the place in the drawing where it occurs. The checks work as a careful second pair of eyes that helps you get the design right, but they are not a certification.</p>
+  <p>The rules come from IEC 60204-1, the standard for electrical equipment on machines. Each problem points to the place in the drawing where it occurs. The checks work as a careful second pair of eyes that helps you get the design right.</p>
  </div>
 </div></section>
 
@@ -106,9 +106,9 @@
  <h2>Running the circuit</h2>
  <div class="body media">
   <div class="text">
-   <p>KoperCAD can switch a circuit drawing on and let it run, so you can see it behave before anything is built. The live view is switched on with <kbd>Shift</kbd>+<kbd>L</kbd>. Pressing the start button in the drawing then makes the contactor pull in and hold itself on, and the lamp lights up. The wires that carry current glow in copper. Pressing stop makes everything drop out again, just as it would in the real cabinet.</p>
+   <p>KoperCAD can switch a circuit drawing on and let it run, so you can see the circuit in action. The live view is switched on with <kbd>Shift</kbd>+<kbd>L</kbd>. Pressing the start button in the drawing then makes the contactor pull in and hold itself on, and the lamp lights up. The wires that carry current glow in copper. Pressing stop makes everything drop out again, just as it would in the real cabinet.</p>
    <p>This makes it possible to find out why a circuit misbehaves before a single wire is connected. Faults can be added too, such as a short to earth or a contact that will not open, to see how the circuit and its protection respond.</p>
-   <p>Add-ons can take this further. The Controllers add-on gives you a virtual operator remote to drive the circuit with. The Crane kit add-on, which is on its way, connects the circuit to a crane that moves in 3D.</p>
+   <p>Add-ons can take this further. The Controllers add-on gives you a virtual operator remote to drive the circuit with, and the Crane kit, which is in development, connects the circuit to a crane that moves in 3D.</p>
   </div>
   <figure class="shot bare liveclip">
    <div class="screen"><video id="liveclip" muted loop playsinline preload="metadata" poster="assets/media/live-schematic-poster.webp" width="526" height="672" aria-label="Recorded from KoperCAD: the motor starter control circuit running live. Holding start pulls in the contactor and lights the current path, and stop drops it out."><source src="assets/media/live-schematic.mp4" type="video/mp4"></video></div>
@@ -119,7 +119,7 @@
 <section class="part" id="handover"><div class="wrap">
  <h2>Documentation for the workshop</h2>
  <div class="body">
-  <p>When the design is finished, KoperCAD produces what the workshop needs to build and wire the cabinet. That starts with the drawing set, a parts list and a wire list. Next come plans for the terminal strips and cables, and labels for wires and devices. There is also a cut list with the length of every wire, and a full-size drilling template for the mounting plate.</p>
+  <p>KoperCAD produces the documentation that the workshop needs to build and wire the cabinet. That starts with the drawing set, a parts list and a wire list. Next come plans for the terminal strips and cables, and labels for wires and devices. There is also a cut list with the length of every wire, and a full-size drilling template for the mounting plate.</p>
   <p>Everything is produced as PDF files, and the lists are also available as an Excel workbook. Because they all come from the same project, they always agree with the drawing.</p>
  </div>
 </div></section>
@@ -128,15 +128,27 @@
  <h2>Add-ons</h2>
  <div class="body">
   <p>Add-ons are optional packages for a particular kind of work. They are installed from inside the program, under File, Add-ons, and like the program itself they need no administrator rights. Each one lists what it needs before you install it, and it runs apart from the rest of the program.</p>
-  <p>The first add-on is <b>Controllers</b>, a virtual operator remote with levers, an emergency stop and a start button for driving a circuit while it runs. The <b>Crane kit</b> is on its way. It adds crane example projects and a step-by-step tool that sizes a crane's motors and drives. It also brings lessons about cranes and a set of crane safety functions.</p>
+  <div class="addon" id="addon-controllers">
+   <p><b>Controllers</b> is the first add-on that can be installed today. It adds a virtual operator remote with levers, an emergency stop and a start button, for driving a circuit while it runs.</p>
+   <!-- video slot: Controllers add-on clip (footage thread) -->
+  </div>
+  <div class="addon" id="addon-crane">
+   <p><b>Crane kit</b> (in development) connects the circuit to a crane that moves in 3D. It brings crane example projects and a step-by-step tool that sizes a crane's motors and drives. It also adds lessons about cranes and a set of crane safety functions.</p>
+   <!-- video slot: Crane kit clip (footage thread) -->
+  </div>
+  <div class="addon" id="addon-plc">
+   <p><b>PLC and controllers kit</b> (in development) adds module libraries for the common PLC families, such as processors and I/O cards. It also brings a wizard that works out the cards and draws the I/O pages, together with PLC examples and lessons.</p>
+  </div>
+  <p>Further kits are planned for building installations, pumping and process plants, conveyors and packaging lines, and motor control centres.</p>
  </div>
 </div></section>
 
 <section class="part" id="learn"><div class="wrap">
  <h2>Learn as you go</h2>
  <div class="body">
-  <p>The easiest way to get to know KoperCAD is through a finished project. The start screen offers example projects, such as a small motor starter, that are complete designs you can look around in, switch on and change.</p>
-  <p>For more guidance there is Learn, a set of lessons built into the program. They take you through real tasks and check your work at each step, so your first project can also be your first lesson.</p>
+  <p>KoperCAD has a learning programme built into the program, under Learn. Its lessons take you through real tasks in the program and check your work at each step.</p>
+  <p>The lessons are grouped into four levels, named after metals that carry current. <b>Lead</b> covers the foundations: placing and wiring, reading a drawing, a first motor starter, terminals and cables, checks and simple fault finding. <b>Tin</b> is for people who draw and build real panels, with cabinet building, PLC basics, machine safety, heat and protection. <b>Aluminium</b> is the professional level, for engineers who own a machine's design from start to finish. <b>Koper</b>, Dutch for copper, is the mastery level for senior engineers and reviewers.</p>
+  <p>Each level ends with a final project that the program grades with the same checks it uses on real designs. The lessons are still being written, starting with Lead. For a first look around, the start screen also offers finished example projects to open and explore.</p>
  </div>
 </div></section>
 
@@ -144,8 +156,7 @@
  <h2>Install</h2>
  <div class="body">
   <p>KoperCAD runs on Windows. The installer, <code>KoperCAD-0.1.0-setup.exe</code>, is available from the <a href="https://github.com/Herepiggypiggypiggy/kopercad/releases">Releases page</a> on GitHub.</p>
-  <p>The same page also has a portable zip for anyone who would rather not install anything; it can be unpacked anywhere and started from there. A <code>SHA256SUMS</code> file next to the downloads makes it possible to confirm that a file arrived intact.</p>
-  <p>The program is not yet signed with a publisher certificate, so the first time it runs, Windows SmartScreen shows a warning. Selecting More info and then Run anyway lets it start, and the warning does not come back.</p>
+  <p>The same page also has a portable zip for anyone who would rather not install anything; it can be unpacked anywhere and started from there.</p>
   <p>You do not need administrator rights. The installer writes only to your own user folders, where your documents and settings already live, and leaves Program Files and the rest of the computer alone.</p>
   <p>KoperCAD also works completely offline. There is nothing to sign up for, and your projects stay as files on your own disk.</p>
  </div>
@@ -154,10 +165,10 @@
 <section class="part" id="join"><div class="wrap">
  <h2>Test and contribute</h2>
  <div class="body">
-  <p>KoperCAD is still a pre-release. It is tested automatically, but it has not yet been used for everyday work in a company, and real projects find problems that tests miss. That is where you can help.</p>
+  <p>KoperCAD is still a pre-release. It has not yet been used for everyday work in a company, and real projects find problems that tests miss. That is where you can help.</p>
   <div class="two">
    <div>
-    <p>The most useful help comes from people who work through an example and a lesson. Drawing a small real job and noting where the program gets in the way helps just as much. A report is most helpful when it mentions the Windows version, graphics card and display scaling, because problems often depend on them.</p>
+    <p>The most useful help is to draw a small real job and note where the program gets in the way. Working through the lessons and sharing what was unclear is also incredibly valuable. A report is most helpful when it mentions the Windows version, graphics card and display scaling, because problems often depend on them.</p>
     <a class="go" href="https://github.com/Herepiggypiggypiggy/kopercad/issues/new">Report a problem</a>
    </div>
    <div>
