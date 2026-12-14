@@ -212,3 +212,9 @@ section.part .body p,section.part .body .big,section.part .body .text p,section.
  footer.block .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:2rem}
  footer.block .titleblock{grid-column:2;margin-left:0;max-width:48rem;width:100%}
 }
+
+/* the Controllers clip is a portrait capture: text on the left, clip on the right, both inside the column */
+@media (min-width:56.01rem){
+ #addon-controllers{display:grid;grid-template-columns:minmax(0,1fr) 15rem;gap:2.5rem;align-items:start}
+ #addon-controllers .ctlshot{margin-top:0;width:100%}
+}
