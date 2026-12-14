@@ -205,7 +205,6 @@ section.part .body p,section.part .body .big,section.part .body .text p,section.
 .body.media,.body.media.wide{display:block}
 .body.media .shot,.body.media.wide .shot,.addon .shot,.learnshot,.body>.shot.cab3d,.body>.shot{width:100%;max-width:none;justify-self:auto;margin-left:0;margin-right:0}
 .body.media .shot,.body.media.wide .shot,.learnshot{margin-top:1.75rem}
-.liveclip{max-width:28rem !important}
 
 /* the footer title block sits in the same column as the section text */
 @media (min-width:56.01rem){
