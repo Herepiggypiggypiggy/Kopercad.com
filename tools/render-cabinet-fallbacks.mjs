@@ -1,4 +1,4 @@
-// Rebuilds the no-WebGL fallbacks of the 3D cabinet from assets/media/cabinet-v4.glb:
+// Rebuilds the no-WebGL fallbacks of the 3D cabinet from assets/media/cabinet-v5.glb:
 //   assets/media/cabinet-plain.glb        the same model without meshopt compression
 //   assets/media/cabinet-turn/pL-NN.webp  48 turns x 3 heights, rendered by the site's own viewer
 //   assets/media/cabinet-turn/poster.webp 2400x1440 default view
@@ -13,7 +13,7 @@ import {execSync} from 'node:child_process';
 import {extname, join, normalize} from 'node:path';
 
 const root = process.cwd();
-const model = process.argv[2] || 'assets/media/cabinet-v4.glb';
+const model = process.argv[2] || 'assets/media/cabinet-v5.glb';
 const out = join(root, 'assets/media/cabinet-turn');
 mkdirSync(out, {recursive: true});
 
