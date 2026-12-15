@@ -209,7 +209,7 @@ document.addEventListener('visibilitychange',kick);window.addEventListener('focu
 (function(){var f=document.getElementById('cab3d');if(!f||!('IntersectionObserver' in window))return;
 f.addEventListener('dragstart',function(e){e.preventDefault()});
 var fail=function(why){var c=f.querySelector('canvas');if(c)c.remove();f.classList.remove('is-live');console.warn('cab3d: no WebGL view ('+why+'), using the turntable');
-import('/assets/js/cabinet-turntable.js?v=2').then(function(m){return m.mount(f)}).then(function(){f.querySelector('.cab3d-hint').textContent=matchMedia('(pointer:coarse)').matches?'Drag to turn · pinch to zoom':'Drag to turn · scroll to zoom'}).catch(function(e){f.classList.add('is-static');console.error('cab3d',e)})};
+import('/assets/js/cabinet-turntable.js?v=3').then(function(m){return m.mount(f)}).then(function(){f.querySelector('.cab3d-hint').textContent=matchMedia('(pointer:coarse)').matches?'Drag to turn · pinch to zoom':'Drag to turn · scroll to zoom'}).catch(function(e){f.classList.add('is-static');console.error('cab3d',e)})};
 var go=function(){var c=document.createElement('canvas'),ok=false;try{ok=!!(c.getContext('webgl2')||c.getContext('webgl')||c.getContext('experimental-webgl'))}catch(e){}if(!ok)return fail('WebGL is off');
 import('/'+f.dataset.module+'?v=2').then(function(m){return m.mount(f,f.dataset.src,{fallback:'assets/media/cabinet-plain.glb'})}).then(function(){if(matchMedia('(pointer:coarse)').matches)f.querySelector('.cab3d-hint').textContent='Drag to turn · pinch to zoom'}).catch(function(e){fail(String(e&&e.message||e).slice(0,80))})};
 var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();go()}},{rootMargin:'300px'});o.observe(f)})();
